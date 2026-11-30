@@ -4,10 +4,9 @@
    (зелёный, красный, жёлтый спагетти), красный CTA из макета.
    ===================================================================== */
 :root {
-  --bg: #fbfaf7;
+  --bg: #fff;
   --paper: #ffffff;
   --sand: #f5f2eb;
-  --catalog-photo-bg: #f0e3d9;
   --line: #e7e2d7;
   --ink: #161d19;
   --ink-2: #3e4641;
@@ -57,12 +56,8 @@ img {
   display: block;
   max-width: 100%;
 }
-:is(.s-thumb, .p-img, .prod-img) {
-  background: var(--catalog-photo-bg);
-  isolation: isolate;
-}
-:is(.s-thumb, .p-img, .prod-img) img {
-  mix-blend-mode: darken;
+:is(.s-thumb, .ct-img, .cat-hero-img, .p-img, .prod-img) {
+  background: #fff;
 }
 a {
   color: inherit;
@@ -440,10 +435,6 @@ p {
 }
 .main {
   min-width: 0;
-}
-.main-category {
-  --catalog-photo-bg: #fff;
-  background: #fff;
 }
 
 .sidebar {
@@ -923,9 +914,6 @@ p {
   height: 100%;
   object-fit: cover;
   object-position: center;
-}
-.main-category .p-img img:is([src$="-studio-600.jpg"], [src$="-scoop-600.jpg"]) {
-  filter: url('./assets/catalog-white-background.svg#white-background');
 }
 .ct-body {
   flex: 1;

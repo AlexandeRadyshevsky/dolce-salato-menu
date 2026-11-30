@@ -23,8 +23,8 @@ export const productPath = (cat, p) => '/catalog/' + cat.slug + '/' + p.slug;
 
 export const asset = (rel) => (rel ? import.meta.env.BASE_URL + rel : null);
 
-/* Фото товара: <slug>.jpg — 1200px, <slug>-600.jpg — для карточек и поиска */
-export const thumb = (rel) => (rel ? asset(rel.replace(/\.jpg$/, '-600.jpg')) : null);
+/* Превью карточек и поиска имеют суффикс -600 и тот же формат, что оригинал. */
+export const thumb = (rel) => (rel ? asset(rel.replace(/\.(jpg|webp)$/, '-600.$1')) : null);
 export const imgSrcSet = (rel, width = 1200) => (rel ? `${thumb(rel)} 600w, ${asset(rel)} ${width}w` : undefined);
 
 /* Привязка обложки к краю, за который уходит объект (из сборки обложек) */

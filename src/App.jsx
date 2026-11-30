@@ -99,7 +99,7 @@ export default function App({ data }) {
 
       <div className="layout">
         <Sidebar data={data} route={route} onAnchor={onAnchor} onPrice={openPrice} className="sb-desktop" />
-        <main id="main" className={['catalog', 'category'].includes(route.page) ? 'main main-category' : 'main'}>
+        <main id="main" className="main">
           {page}
         </main>
       </div>
