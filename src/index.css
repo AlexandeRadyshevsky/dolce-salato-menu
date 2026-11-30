@@ -892,7 +892,7 @@ p {
 
 /* Категории */
 .cats {
-  background: var(--sand);
+  background: #fff;
 }
 .cat-grid {
   display: grid;
@@ -924,7 +924,6 @@ p {
   object-fit: cover;
   object-position: center;
 }
-.ct-img .ct-studio,
 .main-category .p-img img:is([src$="-studio-600.jpg"], [src$="-scoop-600.jpg"]) {
   filter: url('./assets/catalog-white-background.svg#white-background');
 }

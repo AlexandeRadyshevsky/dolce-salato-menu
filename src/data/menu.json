@@ -42,7 +42,7 @@
    "name_it": "Condimenti",
    "order": 1,
    "cover": "images/categories/zapravki.jpg",
-   "tile_cover": "images/categories/zapravki-tile.jpg",
+   "tile_cover": "images/categories/zapravki-tile-white.webp",
    "products": [],
    "cover_pos": "right center"
   },
@@ -55,7 +55,7 @@
    "parent": "zapravki",
    "cover": "images/catalog/olivkovoe-maslo/olivkovoe-maslo-extra-virgin-buio-optom.jpg",
    "cover_fit": "contain",
-   "tile_cover": "images/categories/olivkovoe-maslo-tile.jpg",
+   "tile_cover": "images/categories/olivkovoe-maslo-tile-white.webp",
    "products": [
     {
      "slug": "olivkovoe-maslo-extra-virgin-buio-optom",
@@ -287,7 +287,7 @@
    "parent": "zapravki",
    "cover": "images/catalog/uksus/balzamicheskiy-uksus-iz-redzhio-emilii-optom.jpg",
    "cover_fit": "contain",
-   "tile_cover": "images/categories/uksus-tile.jpg",
+   "tile_cover": "images/categories/uksus-tile-white.webp",
    "products": [
     {
      "slug": "balzamicheskiy-uksus-iz-redzhio-emilii-optom",
@@ -415,7 +415,7 @@
    "name_it": "Pasta",
    "order": 4,
    "cover": "images/categories/pasta.jpg",
-   "tile_cover": "images/categories/pasta-tile.jpg",
+   "tile_cover": "images/categories/pasta-tile-white.webp",
    "products": [
     {
      "slug": "spagetti-optom",
@@ -831,7 +831,7 @@
    "name_it": "Riso",
    "order": 5,
    "cover": "images/categories/ris.jpg",
-   "tile_cover": "images/categories/ris-tile.jpg",
+   "tile_cover": "images/categories/ris-tile-white.webp",
    "products": [
     {
      "slug": "ris-karnaroli-acquerello-optom",
@@ -923,7 +923,7 @@
    "name_it": "Zafferano",
    "order": 6,
    "cover": "images/categories/shafran.jpg",
-   "tile_cover": "images/categories/shafran-tile.jpg",
+   "tile_cover": "images/categories/shafran-tile-white.webp",
    "products": [
     {
      "slug": "ryltsa-shafrana-optom",
@@ -946,7 +946,7 @@
    "name_it": "Farina",
    "order": 7,
    "cover": "images/categories/muka.jpg",
-   "tile_cover": "images/categories/muka-tile.jpg",
+   "tile_cover": "images/categories/muka-tile-white.webp",
    "products": [
     {
      "slug": "muka-iz-myagkikh-sortov-pshenitsy-tipa-00-sacco-celeste-optom",
@@ -1019,7 +1019,7 @@
    "order": 8,
    "cover": "images/categories/farro.jpg",
    "cover_fit": "contain",
-   "tile_cover": "images/categories/farro-scoop-tile.jpg",
+   "tile_cover": "images/categories/farro-scoop-tile-white.webp",
    "products": [
     {
      "slug": "zerna-pshenitsy-spelty-farro-perlato-optom",
@@ -1043,7 +1043,7 @@
    "name_it": "Brodi",
    "order": 9,
    "cover": "images/categories/smesi-dlya-bulonov.jpg",
-   "tile_cover": "images/categories/smesi-dlya-bulonov-studio-tile.jpg",
+   "tile_cover": "images/categories/smesi-dlya-bulonov-studio-tile-white.webp",
    "products": [
     {
      "slug": "smes-dlya-prigotovleniya-bulona-iz-belykh-gribov-optom",
@@ -1125,7 +1125,7 @@
    "name_it": "Verdura",
    "order": 10,
    "cover": "images/categories/ovoshchi.jpg",
-   "tile_cover": "images/categories/ovoshchi-tile.jpg",
+   "tile_cover": "images/categories/ovoshchi-tile-white.webp",
    "products": [
     {
      "slug": "pomidory-polusushenye-po-derevenski-optom",
@@ -1739,7 +1739,7 @@
    "name_it": "Funghi",
    "order": 11,
    "cover": "images/categories/griby.jpg",
-   "tile_cover": "images/categories/griby-tile.jpg",
+   "tile_cover": "images/categories/griby-tile-white.webp",
    "products": [
     {
      "slug": "obzharennye-v-masle-shampinony-optom",
@@ -1805,7 +1805,7 @@
    "name_it": "Origano",
    "order": 12,
    "cover": "images/categories/oregano.jpg",
-   "tile_cover": "images/categories/oregano-tile.jpg",
+   "tile_cover": "images/categories/oregano-tile-white.webp",
    "products": [
     {
      "slug": "oregano-dikorastushchiy-optom",
@@ -1829,7 +1829,7 @@
    "name_it": "Specialità di Mare",
    "order": 13,
    "cover": "images/categories/ryba-i-moreprodukty.jpg",
-   "tile_cover": "images/categories/ryba-i-moreprodukty-tile.jpg",
+   "tile_cover": "images/categories/ryba-i-moreprodukty-tile-white.webp",
    "products": [
     {
      "slug": "file-anchousov-v-podsolnechnom-masle-optom",
@@ -1897,7 +1897,7 @@
    "name_it": "Creme e salse",
    "order": 14,
    "cover": "images/categories/kremy-i-sousy.jpg",
-   "tile_cover": "images/categories/kremy-i-sousy-tile.jpg",
+   "tile_cover": "images/categories/kremy-i-sousy-tile-white.webp",
    "products": [
     {
      "slug": "krem-iz-belykh-gribov-optom",
@@ -2122,7 +2122,7 @@
    "name_it": "Linea retail",
    "order": 15,
    "cover": "images/categories/liniya-riteyl.jpg",
-   "tile_cover": "images/categories/liniya-riteyl-tile.jpg",
+   "tile_cover": "images/categories/liniya-riteyl-tile-white.webp",
    "products": [
     {
      "slug": "pomidory-sushenye-v-masle-optom",
@@ -2350,7 +2350,7 @@
    "name_it": "Frutta",
    "order": 16,
    "cover": "images/categories/frukty.jpg",
-   "tile_cover": "images/categories/frukty-tile.jpg",
+   "tile_cover": "images/categories/frukty-tile-white.webp",
    "products": [
     {
      "slug": "mini-grushi-v-sirope-optom",
@@ -2432,7 +2432,7 @@
    "name_it": "Salse in abbinamento a formaggi e carni",
    "order": 17,
    "cover": "images/categories/dopolneniya-k-syram-i-myasnym-delikatesam.jpg",
-   "tile_cover": "images/categories/dopolneniya-k-syram-i-myasnym-delikatesam-tile.jpg",
+   "tile_cover": "images/categories/dopolneniya-k-syram-i-myasnym-delikatesam-tile-white.webp",
    "products": [
     {
      "slug": "mostarda-iz-inzhira-optom",
@@ -2516,7 +2516,7 @@
    "name_it": "Carni e salumi",
    "order": 18,
    "cover": "images/categories/myasnye-delikatesy.jpg",
-   "tile_cover": "images/categories/myasnye-delikatesy-tile.jpg",
+   "tile_cover": "images/categories/myasnye-delikatesy-tile-white.webp",
    "products": [
     {
      "slug": "mortadella-optom",
@@ -2718,7 +2718,7 @@
    "name_it": "Formaggi",
    "order": 19,
    "cover": "images/categories/syry.jpg",
-   "tile_cover": "images/categories/syry-tile.jpg",
+   "tile_cover": "images/categories/syry-tile-white.webp",
    "products": [
     {
      "slug": "syr-sverkhtverdyy-grand-vyatka-optom",
@@ -2789,7 +2789,7 @@
    "order": 20,
    "cover": "images/categories/tryufel.jpg",
    "cover_fit": "contain",
-   "tile_cover": "images/categories/tryufel-tile.jpg",
+   "tile_cover": "images/categories/tryufel-tile-white.webp",
    "products": [
     {
      "slug": "tryufel-chernyy-optom",
@@ -2810,7 +2810,7 @@
    "name_it": "Dolci",
    "order": 21,
    "cover": "images/categories/deserty.jpg",
-   "tile_cover": "images/categories/deserty-tile.jpg",
+   "tile_cover": "images/categories/deserty-tile-white.webp",
    "products": [
     {
      "slug": "shokolad-molochnyy-bluemoon-optom",
@@ -3011,7 +3011,7 @@
    "name_it": "Specialità delle feste",
    "order": 22,
    "cover": "images/categories/prazdnichnaya-produktsiya.jpg",
-   "tile_cover": "images/categories/prazdnichnaya-produktsiya-tile.jpg",
+   "tile_cover": "images/categories/prazdnichnaya-produktsiya-tile-white.webp",
    "products": [
     {
      "slug": "kulich-limonnoe-naslazhdenie-optom",

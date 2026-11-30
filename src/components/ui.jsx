@@ -46,7 +46,6 @@ export function CategoryTile({ data, cat, delay = 0, showCount }) {
         <span className="ct-img">
           {img && (
             <img
-              className={cat.tile_cover ? 'ct-studio' : undefined}
               src={img}
               alt={name(cat)}
               loading="lazy"
