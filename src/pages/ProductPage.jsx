@@ -1,5 +1,5 @@
 import { useLang, useProductText } from '../i18n.jsx';
-import { asset, categoryById, catPath } from '../lib/catalog.js';
+import { asset, categoryById, catPath, hasPackageShadow } from '../lib/catalog.js';
 import { Crumbs, Eyebrow, ProductCard } from '../components/ui.jsx';
 import { IconArrow } from '../components/Icons.jsx';
 
@@ -36,7 +36,7 @@ export default function ProductPage({ data, cat, product, onPrice }) {
       />
 
       <article className="prod">
-        <div className="prod-img">
+        <div className={hasPackageShadow(product) ? 'prod-img package-shadow' : 'prod-img'}>
           {product.image && (
             <img src={asset(product.image)} alt={name(product)} />
           )}

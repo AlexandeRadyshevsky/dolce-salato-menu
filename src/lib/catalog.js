@@ -20,6 +20,7 @@ export const totalProducts = (data) => data.categories.reduce((n, c) => n + c.pr
 
 export const catPath = (cat) => '/catalog/' + cat.slug;
 export const productPath = (cat, p) => '/catalog/' + cat.slug + '/' + p.slug;
+export const hasPackageShadow = (p) => ['spagetti-amadio-optom', 'linguine-amadio-optom'].includes(p.slug);
 
 export const asset = (rel) => (rel ? import.meta.env.BASE_URL + rel : null);
 
