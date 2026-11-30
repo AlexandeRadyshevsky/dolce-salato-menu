@@ -57,11 +57,11 @@ img {
   display: block;
   max-width: 100%;
 }
-:is(.s-thumb, .ct-img, .cat-hero-img, .p-img, .prod-img) {
+:is(.s-thumb, .p-img, .prod-img) {
   background: var(--catalog-photo-bg);
   isolation: isolate;
 }
-:is(.s-thumb, .ct-img, .cat-hero-img, .p-img, .prod-img) img {
+:is(.s-thumb, .p-img, .prod-img) img {
   mix-blend-mode: darken;
 }
 a {
@@ -440,6 +440,10 @@ p {
 }
 .main {
   min-width: 0;
+}
+.main-category {
+  --catalog-photo-bg: #fff;
+  background: #fff;
 }
 
 .sidebar {
@@ -906,7 +910,6 @@ p {
   transition: box-shadow 0.35s var(--ease), transform 0.35s var(--ease);
 }
 .ct-img {
-  --cover-scale: 1.08;
   position: relative;
   flex: none;
   width: 100%;
@@ -920,11 +923,10 @@ p {
   height: 100%;
   object-fit: cover;
   object-position: center;
-  transform: scale(var(--cover-scale));
 }
-.ct-img-contain img {
-  object-fit: contain;
-  transform: none;
+.ct-img .ct-studio,
+.main-category .p-img img:is([src$="-studio-600.jpg"], [src$="-scoop-600.jpg"]) {
+  filter: url('./assets/catalog-white-background.svg#white-background');
 }
 .ct-body {
   flex: 1;
@@ -1304,7 +1306,7 @@ p {
 .cat-hero-img img {
   width: 100%;
   height: 100%;
-  object-fit: contain;
+  object-fit: cover;
 }
 .subcats {
   display: flex;
@@ -1969,9 +1971,6 @@ p {
   .cat-grid {
     grid-template-columns: repeat(2, minmax(0, 1fr));
     gap: 10px;
-  }
-  .ct-img {
-    --cover-scale: 1.12;
   }
   .ct-body {
     padding: 10px 10px 12px;

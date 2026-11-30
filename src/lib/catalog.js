@@ -30,9 +30,8 @@ export const imgSrcSet = (rel, width = 1200) => (rel ? `${thumb(rel)} 600w, ${as
 /* Привязка обложки к краю, за который уходит объект (из сборки обложек) */
 export const coverPos = (cat) => cat.cover_pos || 'center';
 
-/* Обложка категории: подготовленный кадр, обложка PDF или фото первого товара. */
+/* Обложка категории из PDF. Фото первого товара используется как запасной вариант. */
 export function coverOf(data, cat) {
-  if (cat.tile_cover) return asset(cat.tile_cover);
   if (cat.cover) return asset(cat.cover);
   const withImg = productsOf(data, cat).find((p) => p.image);
   return withImg ? asset(withImg.image) : null;

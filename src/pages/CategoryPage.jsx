@@ -38,7 +38,7 @@ export default function CategoryPage({ data, cat, onPrice }) {
         </div>
         {cover && (
           <div className="cat-hero-img">
-            <img src={cover} alt={cat.name_ru} />
+            <img src={cover} alt={name(cat)} style={{ objectFit: cat.cover_fit, objectPosition: coverPos(cat) }} />
           </div>
         )}
       </header>

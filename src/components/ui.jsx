@@ -1,6 +1,6 @@
 import { Link } from '../router.jsx';
 import { useLang, useProductText } from '../i18n.jsx';
-import { catPath, countOf, coverOf, imgSrcSet, plural, productPath, thumb } from '../lib/catalog.js';
+import { asset, catPath, countOf, coverOf, coverPos, imgSrcSet, plural, productPath, thumb } from '../lib/catalog.js';
 import useReveal from './useReveal.js';
 import { IconArrow } from './Icons.jsx';
 
@@ -35,16 +35,24 @@ export function useCount() {
   return (n) => n + ' ' + t(plural(n, ['позиция', 'позиции', 'позиций']), n === 1 ? 'prodotto' : 'prodotti');
 }
 
-/* Плитка категории: обложка из PDF-каталога + название + стрелка */
+/* Плитка категории использует подготовленный кадр или обложку из PDF. */
 export function CategoryTile({ data, cat, delay = 0, showCount }) {
   const { name } = useLang();
   const count = useCount();
-  const img = coverOf(data, cat);
+  const img = asset(cat.tile_cover) ?? coverOf(data, cat);
   return (
     <Reveal as="div" className="cat-tile-wrap" delay={delay}>
       <Link to={catPath(cat)} className="cat-tile">
-        <span className={cat.tile_cover ? 'ct-img ct-img-contain' : 'ct-img'}>
-          {img && <img src={img} alt={cat.name_ru} loading="lazy" />}
+        <span className="ct-img">
+          {img && (
+            <img
+              className={cat.tile_cover ? 'ct-studio' : undefined}
+              src={img}
+              alt={name(cat)}
+              loading="lazy"
+              style={cat.tile_cover ? undefined : { objectFit: cat.cover_fit, objectPosition: coverPos(cat) }}
+            />
+          )}
         </span>
         <span className="ct-body">
           <span className="ct-name">
