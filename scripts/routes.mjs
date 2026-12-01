@@ -144,14 +144,16 @@ export function buildRoutePages(menu, builtIndexHtml, base = '/') {
     }
   }
 
-  // старые адреса переименованных карточек: заглушка с переходом на новый адрес
+  // Переход для статических хостингов без правил nginx.
   for (const { from, to } of redirects(menu)) {
     const target = base + to.slice(1);
+    const canonical = menu.site.url + to.split('?')[0].slice(1);
+    const query = to.includes('?') ? '(location.search ? "&" + location.search.slice(1) : "")' : 'location.search';
     pages.push({
       file: from.replace(/^\//, '') + 'index.html',
       html: `<!DOCTYPE html><html lang="ru"><head><meta charset="UTF-8"><title>Страница переехала</title>
-<meta name="robots" content="noindex"><link rel="canonical" href="${menu.site.url}${to.slice(1)}">
-<meta http-equiv="refresh" content="0; url=${target}"><script>location.replace(${JSON.stringify(target)} + location.search + location.hash)</script>
+<meta name="robots" content="noindex"><link rel="canonical" href="${canonical}">
+<meta http-equiv="refresh" content="0; url=${target}"><script>location.replace(${JSON.stringify(target)} + ${query} + location.hash)</script>
 </head><body><a href="${target}">Страница переехала</a></body></html>`,
     });
   }
@@ -160,7 +162,11 @@ export function buildRoutePages(menu, builtIndexHtml, base = '/') {
 
 /* Старые адреса страниц → новые */
 export function redirects(menu) {
-  const out = [{ from: '/ru/', to: '/' }];
+  const out = [
+    { from: '/ru/', to: '/' },
+    { from: '/it/', to: '/?lang=it' },
+    { from: '/en/', to: '/' },
+  ];
   for (const c of menu.categories)
     for (const p of c.products)
       for (const old of p.old_slugs || []) {
@@ -176,7 +182,12 @@ export function buildNginxRedirects(menu) {
   return (
     '# сгенерировано при сборке (scripts/routes.mjs) — 301 со старых адресов\n' +
     redirects(menu)
-      .map(({ from, to }) => `location = ${from.slice(0, -1)} { return 301 ${to}$is_args$args; }\nlocation = ${from} { return 301 ${to}$is_args$args; }`)
+      .flatMap(({ from, to }) => {
+        const rule = to.includes('?')
+          ? `if ($is_args) { return 301 ${to}&$args; } return 301 ${to};`
+          : `return 301 ${to}$is_args$args;`;
+        return [from.slice(0, -1), from].map((path) => `location = ${path} { ${rule} }`);
+      })
       .join('\n') +
     '\n'
   );

@@ -3,7 +3,6 @@
 
 User-agent: *
 Allow: /
-Disallow: /assets/*.js$
 
 # Яндекс: убираем дубли по UTM-меткам и параметрам сортировки/поиска
 User-agent: Yandex

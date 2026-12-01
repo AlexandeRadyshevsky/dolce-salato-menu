@@ -7,6 +7,8 @@ const LangCtx = createContext({ lang: 'ru', setLang: () => {} });
 
 export function LangProvider({ children }) {
   const [lang, setLang] = useState(() => {
+    const requested = new URLSearchParams(window.location.search).get('lang');
+    if (requested === 'it' || requested === 'ru') return requested;
     try {
       return localStorage.getItem('ds-lang') === 'it' ? 'it' : 'ru';
     } catch {
