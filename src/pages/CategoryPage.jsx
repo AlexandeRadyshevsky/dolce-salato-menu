@@ -63,7 +63,7 @@ export default function CategoryPage({ data, cat, onPrice }) {
               </Link>
             </div>
           )}
-          <div className="p-grid">
+          <div className={s.id === 'pasta' ? 'p-grid pasta-grid' : 'p-grid'}>
             {s.products.map((p, i) => (
               <ProductCard key={p.slug} cat={s} product={p} onPrice={onPrice} delay={(i % 4) * 50} />
             ))}

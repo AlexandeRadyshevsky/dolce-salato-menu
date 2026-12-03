@@ -22,6 +22,40 @@ export const catPath = (cat) => '/catalog/' + cat.slug;
 export const productPath = (cat, p) => '/catalog/' + cat.slug + '/' + p.slug;
 export const hasPackageShadow = (p) => ['spagetti-amadio-optom', 'linguine-amadio-optom'].includes(p.slug);
 
+export function productImageFrame(product, className) {
+  if (hasPackageShadow(product)) return { className: `${className} package-shadow` };
+  if (!product.image_lighting) return { className };
+
+  const [center, base, width, angle] = product.image_lighting;
+  const isPackagedVegetable = /\/catalog\/(ovoshchi|liniya-riteyl)\//.test(product.image);
+  const isVinegar = product.image.includes('/catalog/uksus/');
+  const isDessert = product.image.includes('/catalog/deserty/');
+  const isHolidayProduct = product.image.includes('/catalog/prazdnichnaya-produktsiya/');
+  const contactOnly = /\/catalog\/(ris|muka|deserty|prazdnichnaya-produktsiya|kremy-i-sousy)\//.test(product.image);
+  const classes = [className, 'oil-studio'];
+  const style = {
+    '--oil-center': `${center}%`,
+    '--oil-base': `${base}%`,
+    '--oil-shadow-width': `${width}%`,
+    '--contact-angle': angle === undefined ? undefined : `${angle}deg`,
+  };
+
+  if (isPackagedVegetable || isVinegar) classes.push('studio-softbox');
+  if (isPackagedVegetable) classes.push('studio-container');
+  if (contactOnly) classes.push('studio-contact');
+  if (isDessert) classes.push('studio-dessert');
+  if (isHolidayProduct) classes.push('studio-holiday');
+  if (product.image_secondary_shadow) {
+    const [secondaryCenter, secondaryBase, secondaryWidth] = product.image_secondary_shadow;
+    classes.push('studio-contact-pair');
+    style['--secondary-center'] = `${secondaryCenter}%`;
+    style['--secondary-base'] = `${secondaryBase}%`;
+    style['--secondary-width'] = `${secondaryWidth}%`;
+  }
+
+  return { className: classes.join(' '), style };
+}
+
 export const asset = (rel) => (rel ? import.meta.env.BASE_URL + rel : null);
 
 /* Превью карточек и поиска имеют суффикс -600 и тот же формат, что оригинал. */

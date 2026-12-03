@@ -1358,6 +1358,139 @@ p {
 .p-card:hover .p-img img {
   transform: scale(1.04);
 }
+:is(.p-img, .prod-img) img[src*="-original-shadow"] {
+  mask-image: linear-gradient(to right, transparent 2%, #000 7%);
+}
+.product-color-filters {
+  position: absolute;
+}
+img[src*="/spagetti-fiordimonte-optom-frontal-v2"] {
+  filter: url(#fiordimonte-spaghetti-color);
+}
+.oil-studio {
+  position: relative;
+  isolation: isolate;
+  background: #fff;
+}
+.prod-img.oil-studio {
+  position: sticky;
+}
+.oil-studio::before {
+  content: '';
+  position: absolute;
+  left: var(--oil-center);
+  top: var(--oil-base);
+  width: var(--oil-shadow-width);
+  height: 3%;
+  transform: translate(-46%, -35%);
+  background: radial-gradient(ellipse, rgb(26 22 17 / 27%), transparent 72%);
+  pointer-events: none;
+}
+.oil-studio img {
+  display: block;
+  position: relative;
+  mix-blend-mode: multiply;
+  filter: contrast(1.055) saturate(1.055);
+}
+.p-card:hover .oil-studio img {
+  transform: none;
+}
+:is(.studio-softbox, .studio-contact) {
+  --contact-shadow:
+    radial-gradient(ellipse, rgb(29 24 20 / 48%), transparent 73%)
+      center / 92% 48% no-repeat,
+    radial-gradient(ellipse, rgb(29 24 20 / 25%), transparent 73%)
+      right bottom / 92% 85% no-repeat;
+}
+:is(.studio-softbox, .studio-contact)::before {
+  top: calc(var(--oil-base) - 0.3%);
+  height: 3.7%;
+  transform: translate(-50%, -50%) rotate(var(--contact-angle, 0deg));
+  background: var(--contact-shadow);
+}
+.studio-dessert::before {
+  top: calc(var(--oil-base) - 0.15%);
+  height: 3.9%;
+  --contact-shadow:
+    radial-gradient(ellipse, rgb(29 24 20 / 44%), transparent 72%)
+      center / 100% 52% no-repeat,
+    radial-gradient(ellipse, rgb(29 24 20 / 27%), transparent 72%)
+      right bottom / 99% 86% no-repeat;
+}
+.studio-holiday::before {
+  left: calc(var(--oil-center) + 2.8%);
+  top: calc(var(--oil-base) - 0.9%);
+  width: min(98%, calc(var(--oil-shadow-width) * 1.07));
+  height: 12%;
+  transform: translate(-50%, -50%) rotate(var(--contact-angle, 0deg));
+  background: radial-gradient(
+    ellipse 47% 50% at 54% 48%,
+    rgb(44 31 23 / 25%) 0%,
+    rgb(44 31 23 / 12%) 40%,
+    transparent 100%
+  );
+}
+.studio-holiday::after {
+  content: '';
+  position: absolute;
+  left: var(--oil-center);
+  top: calc(var(--oil-base) - 0.8%);
+  width: calc(var(--oil-shadow-width) * 0.8);
+  height: 5.3%;
+  transform: translate(-50%, -50%) rotate(var(--contact-angle, 0deg));
+  background: radial-gradient(
+    ellipse 49% 48% at 50% 50%,
+    rgb(31 22 17 / 45%) 0%,
+    rgb(31 22 17 / 19%) 43%,
+    transparent 100%
+  );
+  pointer-events: none;
+}
+.studio-holiday img {
+  z-index: 1;
+}
+.studio-contact img {
+  filter: none;
+}
+.studio-contact-pair::after {
+  content: '';
+  position: absolute;
+  left: var(--secondary-center);
+  top: var(--secondary-base);
+  width: var(--secondary-width);
+  height: 3.3%;
+  transform: translate(-50%, -50%);
+  background: var(--contact-shadow);
+  pointer-events: none;
+}
+.studio-contact-pair img {
+  z-index: 1;
+}
+.studio-softbox img {
+  filter: contrast(1.025);
+}
+.studio-softbox::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(
+    ellipse 18% 63% at calc(var(--oil-center) - 8%) 27%,
+    rgb(255 255 255 / 27%),
+    transparent 95%
+  );
+  mix-blend-mode: screen;
+  pointer-events: none;
+}
+.studio-container::before {
+  height: 4.8%;
+}
+.studio-container::after {
+  background: radial-gradient(
+    ellipse 34% 64% at calc(var(--oil-center) - 16%) 23%,
+    rgb(255 255 255 / 21%),
+    transparent 94%
+  );
+}
 .package-shadow {
   isolation: isolate;
 }
@@ -1379,6 +1512,40 @@ p {
 }
 .p-card:hover .package-shadow img {
   transform: none;
+}
+.p-grid.pasta-grid {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: clamp(12px, 1.4vw, 22px);
+}
+.pasta-grid .p-card {
+  border-color: #e8e8e8;
+  box-shadow: 0 2px 8px rgb(22 29 25 / 4%);
+}
+.pasta-grid .p-card:hover {
+  border-color: #d9d9d9;
+  box-shadow: 0 10px 24px rgb(22 29 25 / 9%);
+}
+.pasta-grid .p-img {
+  margin: clamp(8px, 1.6vw, 22px) clamp(8px, 1.6vw, 22px) 0;
+}
+.pasta-grid .p-body {
+  border-top: 0;
+}
+.pasta-grid .p-producer {
+  color: #595959;
+}
+.pasta-grid .p-fmt {
+  color: #333;
+  background: #f3f3f3;
+}
+.pasta-grid .p-actions .btn-outline {
+  color: #fff;
+  background: #242424;
+  border-color: #242424;
+}
+.pasta-grid .p-actions .btn-outline:hover {
+  background: #404040;
+  border-color: #404040;
 }
 .p-ph {
   display: grid;
@@ -2033,6 +2200,10 @@ p {
   }
   .p-grid {
     grid-template-columns: 1fr 1fr;
+    gap: 10px;
+  }
+  .p-grid.pasta-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
     gap: 10px;
   }
   .p-body {

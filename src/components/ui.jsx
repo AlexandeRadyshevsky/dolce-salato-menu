@@ -1,6 +1,6 @@
 import { Link } from '../router.jsx';
 import { useLang, useProductText } from '../i18n.jsx';
-import { asset, catPath, countOf, coverOf, coverPos, hasPackageShadow, imgSrcSet, plural, productPath, thumb } from '../lib/catalog.js';
+import { asset, catPath, countOf, coverOf, coverPos, productImageFrame, imgSrcSet, plural, productPath, thumb } from '../lib/catalog.js';
 import useReveal from './useReveal.js';
 import { IconArrow } from './Icons.jsx';
 
@@ -85,7 +85,7 @@ export function ProductCard({ cat, product, onPrice, delay = 0 }) {
   const qty = pt.format(product) || pt.pack(product);
   return (
     <Reveal as="article" className="p-card" delay={delay}>
-      <Link to={to} className={hasPackageShadow(product) ? 'p-img package-shadow' : 'p-img'} tabIndex={-1} aria-hidden="true">
+      <Link to={to} {...productImageFrame(product, 'p-img')} tabIndex={-1} aria-hidden="true">
         {product.image ? (
           <img
             src={thumb(product.image)}

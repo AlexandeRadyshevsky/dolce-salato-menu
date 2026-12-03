@@ -92,6 +92,18 @@ export default function App({ data }) {
 
   return (
     <>
+      <svg aria-hidden="true" width="0" height="0" className="product-color-filters">
+        <defs>
+          <filter id="fiordimonte-spaghetti-color" colorInterpolationFilters="sRGB">
+            <feColorMatrix type="matrix" values="
+              1.065 0 -.065 0 0
+              -.095 1 .095 0 0
+              -.09 0 1.09 0 0
+              0 0 0 1 0
+            " />
+          </filter>
+        </defs>
+      </svg>
       <a className="skip" href="#main">
         {lang === 'it' ? 'Vai al contenuto' : 'Перейти к содержанию'}
       </a>

@@ -65,7 +65,8 @@
      "format": "500 мл",
      "desc_ru": "Из 100% итальянских оливок Оно воплощает в себе инновации и традиции. Его особенность заключается в сохранении органолептических свойств оливок благодаря особым процессам производства, транспортировки и розлива в условиях отсутствия света и кислорода. Таким образом, это масло имеет длительный срок годности в том числе благодаря тому, что бутылка из темного стекла замедляет окисление и старение продукта. Рекомендуем сочетать с красным мясом, брускеттой, супами из бобовых, пиццей.",
      "page": 7,
-     "image": "images/catalog/olivkovoe-maslo/olivkovoe-maslo-extra-virgin-buio-optom.jpg",
+     "image": "images/catalog/olivkovoe-maslo/olivkovoe-maslo-extra-virgin-buio-optom-lamortazza-studio.jpg",
+     "image_width": 1600,
      "old_slugs": [
       "olivkovoe-maslo-pervogo-otzhima-buyo-optom"
      ],
@@ -79,7 +80,9 @@
      "producer": "Frantoio Gradassi",
      "format": "250 мл · 1 л · 5 л",
      "page": 8,
-     "image": "images/catalog/olivkovoe-maslo/olivkovoe-maslo-extra-virgin-primi-frutti-optom-studio-white.webp",
+     "image_lighting": [49.8, 90.8, 32.4],
+     "image": "images/catalog/olivkovoe-maslo/olivkovoe-maslo-extra-virgin-primi-frutti-optom-studio-source.webp",
+     "image_width": 1700,
      "old_slugs": [
       "maslo-olivkovoe-primi-frutti-optom"
      ]
@@ -92,7 +95,8 @@
      "format": "250 мл · 1 л · 5 л",
      "desc_ru": "исключительно из Итальянских оливок",
      "page": 8,
-     "image": "images/catalog/olivkovoe-maslo/olivkovoe-maslo-extra-virgin-l-italiano-optom.jpg",
+     "image": "images/catalog/olivkovoe-maslo/olivkovoe-maslo-extra-virgin-l-italiano-optom-lamortazza-studio.jpg",
+     "image_width": 1600,
      "old_slugs": [
       "maslo-olivkovoe-litaliano-optom"
      ],
@@ -106,7 +110,8 @@
      "format": "250 мл",
      "desc_ru": "исключительно из Итальянских оливок Масло с добавлением белого трюфеля",
      "page": 8,
-     "image": "images/catalog/olivkovoe-maslo/olivkovoe-maslo-extra-virgin-al-tartufo-bianco-optom.jpg",
+     "image": "images/catalog/olivkovoe-maslo/olivkovoe-maslo-extra-virgin-al-tartufo-bianco-optom-lamortazza-studio.jpg",
+     "image_width": 1600,
      "old_slugs": [
       "maslo-olivkovoe-al-tartufo-bianko-optom"
      ],
@@ -120,7 +125,9 @@
      "format": "250 мл",
      "desc_ru": "исключительно из Итальянских оливок Масло с добавлением черного трюфеля",
      "page": 8,
-     "image": "images/catalog/olivkovoe-maslo/olivkovoe-maslo-extra-virgin-al-tartufo-optom.jpg",
+     "image_lighting": [49.9, 91.4, 24.0],
+     "image": "images/catalog/olivkovoe-maslo/olivkovoe-maslo-extra-virgin-al-tartufo-optom-source-hd.webp",
+     "image_width": 1800,
      "old_slugs": [
       "maslo-olivkovoe-al-tartufo-optom"
      ],
@@ -134,7 +141,9 @@
      "format": "250 мл",
      "desc_ru": "Масло с добавлением перца чили исключительно из Итальянских оливок",
      "page": 8,
-     "image": "images/catalog/olivkovoe-maslo/olivkovoe-maslo-extra-virgin-al-peperoncino-optom.jpg",
+     "image_lighting": [50.0, 90.7, 21.6],
+     "image": "images/catalog/olivkovoe-maslo/olivkovoe-maslo-extra-virgin-al-peperoncino-optom-studio-close.webp",
+     "image_width": 1700,
      "old_slugs": [
       "maslo-olivkovoe-al-peperonchino-optom"
      ],
@@ -148,7 +157,8 @@
      "format": "250 мл · 500 мл",
      "desc_ru": "исключительно из Итальянских оливок",
      "page": 8,
-     "image": "images/catalog/olivkovoe-maslo/olivkovoe-maslo-extra-virgin-centenaria-optom.jpg",
+     "image": "images/catalog/olivkovoe-maslo/olivkovoe-maslo-extra-virgin-centenaria-optom-lamortazza-studio.jpg",
+     "image_width": 1600,
      "old_slugs": [
       "maslo-olivkovoe-chentenaria-optom"
      ],
@@ -162,6 +172,7 @@
      "format": "750 мл",
      "desc_ru": "Исключительно из Таджасских оливок",
      "page": 9,
+     "image_lighting": [49.9, 91.4, 34.3],
      "image": "images/catalog/olivkovoe-maslo/olivkovoe-maslo-extra-virgin-taggiasche-optom.jpg",
      "old_slugs": [
       "maslo-olivkovoe-iz-tadzhasskikh-olivok-optom"
@@ -176,6 +187,7 @@
      "format": "250 мл",
      "desc_ru": "исключительно из итальянских оливок",
      "page": 9,
+     "image_lighting": [49.9, 91.4, 31.6],
      "image": "images/catalog/olivkovoe-maslo/olivkovoe-maslo-extra-virgin-oro-di-frantoio-optom.jpg",
      "old_slugs": [
       "maslo-olivkovoe-oro-di-frantoio-optom"
@@ -189,6 +201,7 @@
      "producer": "Laudemio Frescobaldi",
      "format": "250 мл · 500 мл",
      "page": 10,
+     "image_lighting": [49.9, 91.4, 46.7],
      "image": "images/catalog/olivkovoe-maslo/olivkovoe-maslo-extra-virgin-laudemio-optom.jpg",
      "old_slugs": [
       "maslo-olivkovoe-laudemio-optom"
@@ -201,7 +214,9 @@
      "producer": "Dolce&Salato",
      "format": "1 л",
      "page": 11,
-     "image": "images/catalog/olivkovoe-maslo/olivkovoe-maslo-extra-virgin-dolce-salato-optom.jpg",
+     "image_lighting": [51.1, 91.6, 73.7],
+     "image": "images/catalog/olivkovoe-maslo/olivkovoe-maslo-extra-virgin-dolce-salato-optom-studio-source.webp",
+     "image_width": 1700,
      "old_slugs": [
       "maslo-olivkovoe-dolce-salato-optom"
      ]
@@ -213,7 +228,9 @@
      "producer": "Dolce&Salato",
      "format": "1 л · 5 л",
      "page": 11,
-     "image": "images/catalog/olivkovoe-maslo/salatnoe-maslo-ekstra-dolce-salato-optom.jpg"
+     "image_lighting": [50.0, 89.2, 31.3],
+     "image": "images/catalog/olivkovoe-maslo/salatnoe-maslo-ekstra-dolce-salato-optom-source-hd.webp",
+     "image_width": 1800
     },
     {
      "slug": "olivkovoe-maslo-extra-virgin-al-tartufo-bianco-geofoods-optom",
@@ -224,7 +241,9 @@
      "subtitle_ru": "Масло с ароматом белого трюфеля",
      "desc_ru": "исключительно из итальянских оливок",
      "page": 12,
-     "image": "images/catalog/olivkovoe-maslo/olivkovoe-maslo-extra-virgin-al-tartufo-bianco-geofoods-optom.jpg",
+     "image_lighting": [49.7, 90.6, 22.4],
+     "image": "images/catalog/olivkovoe-maslo/olivkovoe-maslo-extra-virgin-al-tartufo-bianco-geofoods-optom-studio-source.webp",
+     "image_width": 1700,
      "old_slugs": [
       "maslo-olivkovoe-al-tartufo-bianko-geofoods-optom"
      ],
@@ -239,7 +258,9 @@
      "format": "500 мл",
      "desc_ru": "исключительно из тосканских оливок Идеальное масло для приготовления деликатных и легких блюд. Имеет мягкий, сбалансированнй вкус, который отличает продукты Органик. Рекомендуется для заправки салатов, брускетт, рыбных блюд, а также для приготовления майонеза",
      "page": 13,
-     "image": "images/catalog/olivkovoe-maslo/olivkovoe-maslo-extra-virgin-franci-bio-optom.jpg",
+     "image_lighting": [49.7, 91.4, 23.0],
+     "image": "images/catalog/olivkovoe-maslo/olivkovoe-maslo-extra-virgin-franci-bio-optom-studio-source.webp",
+     "image_width": 1700,
      "old_slugs": [
       "maslo-olivkovoe-franci-bio-optom"
      ],
@@ -254,7 +275,9 @@
      "format": "500 мл",
      "desc_ru": "исключительно из итальянских оливок Легкий, свежий, нежный, элегантный фруктовый, с нотами белых фруктов и листьев артишока. Идеально подходит для нежнейших блюд из бобовых, домашней майонезной заправки, закусок из свежих овощей, рыбных блюд и тартаров из говядины",
      "page": 13,
-     "image": "images/catalog/olivkovoe-maslo/olivkovoe-maslo-extra-virgin-delicate-optom.jpg",
+     "image_lighting": [49.7, 91.4, 20.8],
+     "image": "images/catalog/olivkovoe-maslo/olivkovoe-maslo-extra-virgin-delicate-optom-studio-source.webp",
+     "image_width": 1700,
      "old_slugs": [
       "maslo-olivkovoe-delicate-optom"
      ],
@@ -269,7 +292,8 @@
      "format": "500 мл",
      "desc_ru": "исключительно из итальянских оливок Это масло I.G.P. из оливок Nocellara del Belice, Cerasuola, Biancolilla создают, собирая вручную самые маленькие и самые зеленые оливки, выращенные исключительно в рощах компании «Case di Latomie». Его вкус можно охарактеризовать как слегка фруктовый, пряный, сбалансированно горький с приятным послевкусием зеленых томатов и артишоков. Благодаря своему свежему травянистому аромату, это масло идеально подойдет к блюдам из рыбы, к супам, к белому мясу, сырам.",
      "page": 14,
-     "image": "images/catalog/olivkovoe-maslo/olivkovoe-maslo-extra-virgin-centonze-sicilia-igp-optom.jpg",
+     "image": "images/catalog/olivkovoe-maslo/olivkovoe-maslo-extra-virgin-centonze-sicilia-igp-optom-lamortazza-studio.jpg",
+     "image_width": 1600,
      "old_slugs": [
       "maslo-olivkovoe-optom"
      ],
@@ -296,6 +320,7 @@
      "producer": "Acetaia Cavalli",
      "format": "250 мл",
      "page": 15,
+     "image_lighting": [49.9, 91.4, 30.3],
      "image": "images/catalog/uksus/balzamicheskiy-uksus-iz-redzhio-emilii-optom.jpg"
     },
     {
@@ -305,7 +330,9 @@
      "producer": "Oleificio Raineri",
      "format": "250 мл",
      "page": 16,
-     "image": "images/catalog/uksus/balzamicheskiy-uksus-iz-modeny-raineri-optom.jpg"
+     "image_lighting": [49.9, 90.2, 29.2],
+     "image": "images/catalog/uksus/balzamicheskiy-uksus-iz-modeny-raineri-optom-source-hd.webp",
+     "image_width": 1800
     },
     {
      "slug": "balzamicheskiy-uksus-iz-modeny-dolce-salato-optom",
@@ -314,7 +341,9 @@
      "producer": "Dolce&Salato",
      "format": "5 л",
      "page": 16,
-     "image": "images/catalog/uksus/balzamicheskiy-uksus-iz-modeny-dolce-salato-optom.jpg"
+     "image_lighting": [49.8, 90.6, 69.7],
+     "image": "images/catalog/uksus/balzamicheskiy-uksus-iz-modeny-dolce-salato-optom-source-hd.webp",
+     "image_width": 1800
     },
     {
      "slug": "yablochnyy-uksus-optom",
@@ -324,7 +353,9 @@
      "format": "500 мл",
      "subtitle_ru": "Свежие яблоки (100%)",
      "page": 17,
-     "image": "images/catalog/uksus/yablochnyy-uksus-optom-studio-white.webp"
+     "image_lighting": [49.5, 90.2, 24.6],
+     "image": "images/catalog/uksus/yablochnyy-uksus-optom-luggin-clear.webp",
+     "image_width": 1350
     },
     {
      "slug": "yablochnyy-uksus-s-aromatnymi-travami-optom",
@@ -334,7 +365,9 @@
      "format": "250 мл",
      "subtitle_ru": "Свежие яблоки (90 %), садовые травы (10%)",
      "page": 17,
-     "image": "images/catalog/uksus/yablochnyy-uksus-s-aromatnymi-travami-optom-studio-white.webp"
+     "image_lighting": [49.8, 89.6, 23.1],
+     "image": "images/catalog/uksus/yablochnyy-uksus-s-aromatnymi-travami-optom-luggin-clear.webp",
+     "image_width": 2200
     },
     {
      "slug": "balzamicheskiy-uksus-iz-yablok-optom",
@@ -344,7 +377,9 @@
      "format": "250 мл",
      "subtitle_ru": "Свежие яблоки (75%), яблочный сок (25%)",
      "page": 17,
-     "image": "images/catalog/uksus/balzamicheskiy-uksus-iz-yablok-optom-studio-white.webp"
+     "image_lighting": [49.2, 90.4, 18.9],
+     "image": "images/catalog/uksus/balzamicheskiy-uksus-iz-yablok-optom-luggin-clear.webp",
+     "image_width": 1350
     },
     {
      "slug": "uksus-iz-yablok-shampan-optom",
@@ -354,7 +389,9 @@
      "format": "500 мл",
      "subtitle_ru": "Свежие яблоки сорта Шампань (100%)",
      "page": 17,
-     "image": "images/catalog/uksus/uksus-iz-yablok-shampan-optom-studio-white.webp"
+     "image_lighting": [49.2, 90.8, 24.9],
+     "image": "images/catalog/uksus/uksus-iz-yablok-shampan-optom-luggin-clear.webp",
+     "image_width": 1350
     },
     {
      "slug": "svekolnyy-uksus-optom",
@@ -364,7 +401,9 @@
      "format": "250 мл",
      "subtitle_ru": "Свекла (100%)",
      "page": 18,
-     "image": "images/catalog/uksus/svekolnyy-uksus-optom-studio-white.webp"
+     "image_lighting": [50.5, 89.2, 19.2],
+     "image": "images/catalog/uksus/svekolnyy-uksus-optom-luggin-clear.webp",
+     "image_width": 1350
     },
     {
      "slug": "klubnichnyy-uksus-optom",
@@ -374,7 +413,9 @@
      "format": "250 мл",
      "subtitle_ru": "Свежая клубника (100%)",
      "page": 18,
-     "image": "images/catalog/uksus/klubnichnyy-uksus-optom-studio-white.webp"
+     "image_lighting": [48.0, 90.4, 19.5],
+     "image": "images/catalog/uksus/klubnichnyy-uksus-optom-luggin-clear.webp",
+     "image_width": 1350
     },
     {
      "slug": "yablochnyy-uksus-s-buzinoy-optom",
@@ -384,7 +425,9 @@
      "format": "250 мл",
      "subtitle_ru": "Свежие яблоки (90 %), цветы бузины (10%)",
      "page": 18,
-     "image": "images/catalog/uksus/yablochnyy-uksus-s-buzinoy-optom-studio-white.webp"
+     "image_lighting": [47.5, 89.4, 23.4],
+     "image": "images/catalog/uksus/yablochnyy-uksus-s-buzinoy-optom-luggin-clear.webp",
+     "image_width": 1350
     },
     {
      "slug": "malinovyy-uksus-optom",
@@ -394,7 +437,9 @@
      "format": "250 мл",
      "subtitle_ru": "Свежая малина (100%)",
      "page": 18,
-     "image": "images/catalog/uksus/malinovyy-uksus-optom-studio-white.webp"
+     "image_lighting": [49.9, 89.4, 19.2],
+     "image": "images/catalog/uksus/malinovyy-uksus-optom-luggin-clear.webp",
+     "image_width": 1350
     },
     {
      "slug": "uksus-yablochnyy-s-bazilikom-optom",
@@ -404,7 +449,9 @@
      "format": "250 мл",
      "subtitle_ru": "Свежие яблоки (90 %), базилик (10%)",
      "page": 18,
-     "image": "images/catalog/uksus/uksus-yablochnyy-s-bazilikom-optom-studio-white.webp"
+     "image_lighting": [49.9, 89.4, 24.0],
+     "image": "images/catalog/uksus/uksus-yablochnyy-s-bazilikom-optom-luggin-clear.webp",
+     "image_width": 1350
     }
    ]
   },
@@ -424,7 +471,8 @@
      "producer": "Pasta Gentile",
      "format": "500 г",
      "page": 20,
-     "image": "images/catalog/pasta/spagetti-optom.jpg"
+     "image": "images/catalog/pasta/spagetti-optom-front-hd.webp",
+     "image_width": 1500
     },
     {
      "slug": "spagettoni-optom",
@@ -433,7 +481,8 @@
      "producer": "Pasta Gentile",
      "format": "500 г",
      "page": 20,
-     "image": "images/catalog/pasta/spagettoni-optom.jpg"
+     "image": "images/catalog/pasta/spagettoni-optom-lamortazza-hd.jpg",
+     "image_width": 1600
     },
     {
      "slug": "linguine-optom",
@@ -442,7 +491,8 @@
      "producer": "Pasta Gentile",
      "format": "500 г",
      "page": 20,
-     "image": "images/catalog/pasta/linguine-optom.jpg"
+     "image": "images/catalog/pasta/linguine-optom-lamortazza-hd.jpg",
+     "image_width": 1600
     },
     {
      "slug": "spagetti-vremya-varki-12-minut-optom",
@@ -451,7 +501,8 @@
      "producer": "Pasta Gentile",
      "format": "500 г",
      "page": 20,
-     "image": "images/catalog/pasta/spagetti-vremya-varki-12-minut-optom.jpg"
+     "image": "images/catalog/pasta/spagetti-vremya-varki-12-minut-optom-lamortazza-hd.jpg",
+     "image_width": 1600
     },
     {
      "slug": "mafalde-optom",
@@ -460,7 +511,8 @@
      "producer": "Pasta Gentile",
      "format": "500 г",
      "page": 21,
-     "image": "images/catalog/pasta/mafalde-optom.jpg"
+     "image": "images/catalog/pasta/mafalde-optom-lamortazza-hd.jpg",
+     "image_width": 1600
     },
     {
      "slug": "dziti-korti-rigati-optom",
@@ -469,7 +521,8 @@
      "producer": "Pasta Gentile",
      "format": "500 г",
      "page": 21,
-     "image": "images/catalog/pasta/dziti-korti-rigati-optom.jpg"
+     "image": "images/catalog/pasta/dziti-korti-rigati-optom-frontal-v2.webp",
+     "image_width": 1254
     },
     {
      "slug": "talyatelle-optom",
@@ -478,7 +531,8 @@
      "producer": "Pasta Gentile",
      "format": "500 г",
      "page": 21,
-     "image": "images/catalog/pasta/talyatelle-optom.jpg"
+     "image": "images/catalog/pasta/talyatelle-optom-lamortazza-hd.jpg",
+     "image_width": 1600
     },
     {
      "slug": "shalatelli-optom",
@@ -487,7 +541,8 @@
      "producer": "Pasta Gentile",
      "format": "500 г",
      "page": 21,
-     "image": "images/catalog/pasta/shalatelli-optom.jpg"
+     "image": "images/catalog/pasta/shalatelli-optom-lamortazza-hd.jpg",
+     "image_width": 1600
     },
     {
      "slug": "penne-optom",
@@ -496,7 +551,8 @@
      "producer": "Pasta Gentile",
      "format": "500 г",
      "page": 21,
-     "image": "images/catalog/pasta/penne-optom.jpg"
+     "image": "images/catalog/pasta/penne-optom-frontal-v2.webp",
+     "image_width": 1254
     },
     {
      "slug": "medze-penne-optom",
@@ -505,7 +561,8 @@
      "producer": "Pasta Gentile",
      "format": "500 г",
      "page": 21,
-     "image": "images/catalog/pasta/medze-penne-optom.jpg"
+     "image": "images/catalog/pasta/medze-penne-optom-lamortazza-hd.jpg",
+     "image_width": 1600
     },
     {
      "slug": "penne-rigate-optom",
@@ -514,7 +571,8 @@
      "producer": "Pasta Gentile",
      "format": "500 г",
      "page": 21,
-     "image": "images/catalog/pasta/penne-rigate-optom.jpg"
+     "image": "images/catalog/pasta/penne-rigate-optom-frontal-v2.webp",
+     "image_width": 1254
     },
     {
      "slug": "pennette-rigate-optom",
@@ -523,7 +581,8 @@
      "producer": "Pasta Gentile",
      "format": "500 г",
      "page": 21,
-     "image": "images/catalog/pasta/pennette-rigate-optom.jpg"
+     "image": "images/catalog/pasta/pennette-rigate-optom-lamortazza-hd.jpg",
+     "image_width": 1600
     },
     {
      "slug": "kalamaretti-optom",
@@ -532,7 +591,8 @@
      "producer": "Pasta Gentile",
      "format": "500 г",
      "page": 22,
-     "image": "images/catalog/pasta/kalamaretti-optom.jpg"
+     "image": "images/catalog/pasta/kalamaretti-optom-lamortazza-hd.jpg",
+     "image_width": 1600
     },
     {
      "slug": "tubetti-rigati-optom",
@@ -541,7 +601,8 @@
      "producer": "Pasta Gentile",
      "format": "500 г",
      "page": 22,
-     "image": "images/catalog/pasta/tubetti-rigati-optom.jpg"
+     "image": "images/catalog/pasta/tubetti-rigati-optom-lamortazza-hd.jpg",
+     "image_width": 1600
     },
     {
      "slug": "medze-manike-rigate-optom",
@@ -550,7 +611,8 @@
      "producer": "Pasta Gentile",
      "format": "500 г",
      "page": 22,
-     "image": "images/catalog/pasta/medze-manike-rigate-optom.jpg"
+     "image": "images/catalog/pasta/medze-manike-rigate-optom-frontal-v2.webp",
+     "image_width": 1254
     },
     {
      "slug": "rigatoni-optom",
@@ -559,7 +621,8 @@
      "producer": "Pasta Gentile",
      "format": "500 г",
      "page": 22,
-     "image": "images/catalog/pasta/rigatoni-optom.jpg"
+     "image": "images/catalog/pasta/rigatoni-optom-lamortazza-hd.jpg",
+     "image_width": 1600
     },
     {
      "slug": "trechche-optom",
@@ -568,7 +631,8 @@
      "producer": "Pasta Gentile",
      "format": "500 г",
      "page": 22,
-     "image": "images/catalog/pasta/trechche-optom.jpg"
+     "image": "images/catalog/pasta/trechche-optom-lamortazza-hd.jpg",
+     "image_width": 1600
     },
     {
      "slug": "vezuvio-optom",
@@ -577,7 +641,8 @@
      "producer": "Pasta Gentile",
      "format": "500 г",
      "page": 22,
-     "image": "images/catalog/pasta/vezuvio-optom.jpg"
+     "image": "images/catalog/pasta/vezuvio-optom-lamortazza-hd.jpg",
+     "image_width": 1600
     },
     {
      "slug": "kazerechche-optom",
@@ -586,7 +651,8 @@
      "producer": "Pasta Gentile",
      "format": "500 г",
      "page": 22,
-     "image": "images/catalog/pasta/kazerechche-optom.jpg"
+     "image": "images/catalog/pasta/kazerechche-optom-lamortazza-hd.jpg",
+     "image_width": 1600
     },
     {
      "slug": "kandele-korte-optom",
@@ -595,7 +661,8 @@
      "producer": "Pasta Gentile",
      "format": "500 г",
      "page": 22,
-     "image": "images/catalog/pasta/kandele-korte-optom.jpg"
+     "image": "images/catalog/pasta/kandele-korte-optom-lamortazza-hd.jpg",
+     "image_width": 1600
     },
     {
      "slug": "pakkeri-optom",
@@ -604,7 +671,8 @@
      "producer": "Pasta Gentile",
      "format": "500 г",
      "page": 23,
-     "image": "images/catalog/pasta/pakkeri-optom.jpg"
+     "image": "images/catalog/pasta/pakkeri-optom-lamortazza-hd.jpg",
+     "image_width": 1600
     },
     {
      "slug": "pakkeri-rigati-optom",
@@ -613,7 +681,8 @@
      "producer": "Pasta Gentile",
      "format": "500 г",
      "page": 23,
-     "image": "images/catalog/pasta/pakkeri-rigati-optom.jpg"
+     "image": "images/catalog/pasta/pakkeri-rigati-optom-lamortazza-hd.jpg",
+     "image_width": 1600
     },
     {
      "slug": "konkiloni-optom",
@@ -622,7 +691,8 @@
      "producer": "Pasta Gentile",
      "format": "500 г",
      "page": 23,
-     "image": "images/catalog/pasta/konkiloni-optom.jpg"
+     "image": "images/catalog/pasta/konkiloni-optom-lamortazza-hd.jpg",
+     "image_width": 1600
     },
     {
      "slug": "orekette-napoletane-optom",
@@ -631,7 +701,8 @@
      "producer": "Pasta Gentile",
      "format": "500 г",
      "page": 23,
-     "image": "images/catalog/pasta/orekette-napoletane-optom.jpg"
+     "image": "images/catalog/pasta/orekette-napoletane-optom-frontal-v2.webp",
+     "image_width": 1254
     },
     {
      "slug": "mista-korta-optom",
@@ -640,7 +711,8 @@
      "producer": "Pasta Gentile",
      "format": "500 г",
      "page": 23,
-     "image": "images/catalog/pasta/mista-korta-optom.jpg"
+     "image": "images/catalog/pasta/mista-korta-optom-lamortazza-hd.jpg",
+     "image_width": 1600
     },
     {
      "slug": "medzi-pakkeri-optom",
@@ -649,7 +721,8 @@
      "producer": "Pasta Gentile",
      "format": "500 г",
      "page": 23,
-     "image": "images/catalog/pasta/medzi-pakkeri-optom.jpg"
+     "image": "images/catalog/pasta/medzi-pakkeri-optom-lamortazza-hd.jpg",
+     "image_width": 1600
     },
     {
      "slug": "noketti-optom",
@@ -658,7 +731,8 @@
      "producer": "Pasta Gentile",
      "format": "500 г",
      "page": 23,
-     "image": "images/catalog/pasta/noketti-optom.jpg"
+     "image": "images/catalog/pasta/noketti-optom-lamortazza-hd.jpg",
+     "image_width": 1600
     },
     {
      "slug": "semini-optom",
@@ -667,7 +741,8 @@
      "producer": "Pasta Gentile",
      "format": "500 г",
      "page": 23,
-     "image": "images/catalog/pasta/semini-optom.jpg"
+     "image": "images/catalog/pasta/semini-optom-lamortazza-hd.jpg",
+     "image_width": 1600
     },
     {
      "slug": "vezuvio-amadio-optom",
@@ -730,7 +805,8 @@
      "producer": "Fiordimonte",
      "format": "500 г",
      "page": 25,
-     "image": "images/catalog/pasta/medze-manike-fiordimonte-optom.jpg"
+     "image": "images/catalog/pasta/medze-manike-fiordimonte-optom-front-hd.jpg",
+     "image_width": 1600
     },
     {
      "slug": "penne-fiordimonte-optom",
@@ -739,7 +815,8 @@
      "producer": "Fiordimonte",
      "format": "500 г",
      "page": 25,
-     "image": "images/catalog/pasta/penne-fiordimonte-optom.jpg"
+     "image": "images/catalog/pasta/penne-fiordimonte-optom-front-hd.jpg",
+     "image_width": 1600
     },
     {
      "slug": "spagetti-fiordimonte-optom",
@@ -748,7 +825,8 @@
      "producer": "Fiordimonte",
      "format": "500 г",
      "page": 25,
-     "image": "images/catalog/pasta/spagetti-fiordimonte-optom.jpg"
+     "image": "images/catalog/pasta/spagetti-fiordimonte-optom-frontal-v2.webp",
+     "image_width": 1254
     },
     {
      "slug": "lingvine-optom",
@@ -757,7 +835,8 @@
      "producer": "Fiordimonte",
      "format": "500 г",
      "page": 25,
-     "image": "images/catalog/pasta/lingvine-optom.jpg"
+     "image": "images/catalog/pasta/lingvine-optom-front-hd.jpg",
+     "image_width": 1600
     },
     {
      "slug": "fuzilli-optom",
@@ -766,7 +845,8 @@
      "producer": "Fiordimonte",
      "format": "500 г",
      "page": 26,
-     "image": "images/catalog/pasta/fuzilli-optom.jpg"
+     "image": "images/catalog/pasta/fuzilli-optom-front-hd.jpg",
+     "image_width": 1600
     },
     {
      "slug": "rizoni-optom",
@@ -775,7 +855,8 @@
      "producer": "Fiordimonte",
      "format": "500 г",
      "page": 26,
-     "image": "images/catalog/pasta/rizoni-optom.jpg"
+     "image": "images/catalog/pasta/rizoni-optom-front-hd.jpg",
+     "image_width": 1600
     },
     {
      "slug": "rigatoni-fiordimonte-optom",
@@ -784,7 +865,8 @@
      "producer": "Fiordimonte",
      "format": "500 г",
      "page": 26,
-     "image": "images/catalog/pasta/rigatoni-fiordimonte-optom.jpg"
+     "image": "images/catalog/pasta/rigatoni-fiordimonte-optom-front-hd.jpg",
+     "image_width": 1600
     },
     {
      "slug": "pakkeri-fiordimonte-optom",
@@ -793,7 +875,8 @@
      "producer": "Fiordimonte",
      "format": "500 г",
      "page": 26,
-     "image": "images/catalog/pasta/pakkeri-fiordimonte-optom.jpg"
+     "image": "images/catalog/pasta/pakkeri-fiordimonte-optom-front-hd.jpg",
+     "image_width": 1600
     },
     {
      "slug": "strotstsapreti-optom",
@@ -802,7 +885,8 @@
      "producer": "Fiordimonte",
      "format": "500 г",
      "page": 26,
-     "image": "images/catalog/pasta/strotstsapreti-optom.jpg"
+     "image": "images/catalog/pasta/strotstsapreti-optom-front-hd.jpg",
+     "image_width": 1600
     },
     {
      "slug": "kalamarata-fiordimonte-optom",
@@ -811,7 +895,8 @@
      "producer": "Fiordimonte",
      "format": "500 г",
      "page": 26,
-     "image": "images/catalog/pasta/kalamarata-fiordimonte-optom.jpg"
+     "image": "images/catalog/pasta/kalamarata-fiordimonte-optom-front-hd.jpg",
+     "image_width": 1600
     },
     {
      "slug": "fregola-sarda-optom",
@@ -841,6 +926,7 @@
      "format": "2,5 кг",
      "subtitle_ru": "Категория «А», класс «Экстра»",
      "page": 29,
+     "image_lighting": [45.3, 91.2, 48.9],
      "image": "images/catalog/ris/ris-karnaroli-acquerello-optom.jpg"
     },
     {
@@ -851,6 +937,7 @@
      "format": "500 г",
      "subtitle_ru": "Категория «А», класс «Экстра»",
      "page": 29,
+     "image_lighting": [48.9, 91.2, 60.2],
      "image": "images/catalog/ris/ris-karnaroli-acquerello-vyderzhka-8-let-optom.jpg"
     },
     {
@@ -861,6 +948,7 @@
      "format": "1 кг",
      "subtitle_ru": "Категория «А», класс «Экстра»",
      "page": 29,
+     "image_lighting": [50.5, 90.6, 53.2],
      "image": "images/catalog/ris/ris-karnaroli-acquerello-vyderzhka-1-god-optom.jpg"
     },
     {
@@ -871,6 +959,7 @@
      "format": "500 г",
      "subtitle_ru": "Категория «А», класс «Экстра»",
      "page": 29,
+     "image_lighting": [49.2, 90.6, 60.5],
      "image": "images/catalog/ris/ris-karnaroli-acquerello-acquerello-optom.jpg"
     },
     {
@@ -880,6 +969,7 @@
      "format": "1 кг",
      "desc_ru": "Исключительно плотные, крупные удлиненные зерна с маленькой жемчужиной в центрею. Высокое содержание амилозы, изумительный баланс впитываемости жидкости и низкой потерей крахмала, отличная способность не развариваться во время приготовления - все эти качества делают рис карнароли «Королем» среди всех сортов итальянского риса.",
      "page": 30,
+     "image_lighting": [49.4, 90.0, 45.9],
      "image": "images/catalog/ris/ris-karnaroli-valle-optom.jpg",
      "desc_it": "L’eccezionale compattezza dei suoi chicchi, grossi e allungati con piccola perla centrale, l’alto contenuto di amilosio, l’ottimo equilibrio tra buona capacità di assorbimento dei liquidi e bassa perdita di amido insieme all’eccezionale tenuta di cottura ne fanno il “Re” dei risi italiani."
     },
@@ -890,6 +980,7 @@
      "format": "1 кг",
      "desc_ru": "Рис сорта Мирай очень деликатно обрабатывают, что отражается на самом зернышке: оно гладкое и блестящее и не содержит вкраплений. Этот рис прекрасно подходит для приготовления разнообразных типичных блюд японской кухни.",
      "page": 30,
+     "image_lighting": [52.1, 91.4, 63.4],
      "image": "images/catalog/ris/ris-dlya-sushi-mirai-optom.jpg",
      "desc_it": "Il riso Mirai è sottoposto ad un’accurata lavorazione che lo rende splendido e brillante, senza impurità, già pronto per la preparazione di tante ricette tipiche della cucina giapponese."
     },
@@ -900,6 +991,8 @@
      "format": "1 кг",
      "desc_ru": "Этот рис богат волокнами, минеральными солями и витаминами, в частности, железом. Идеально подходит для приготовления холодных салатов и гарниров к блюдам из мяса. Он хорошо сочетается с тыквой, сырами и рыбой.",
      "page": 30,
+     "image_lighting": [48.7, 91.4, 48.3],
+     "image_secondary_shadow": [50, 54, 38],
      "image": "images/catalog/ris/krasnyy-ris-ermes-optom.jpg",
      "desc_it": "Questo riso è ricco di fibra, sali minerali, vitamine e soprattutto ferro. È ideale per insalate fredde, come condimento ai carni cotti. Si sposa bene anche con formaggi, pesce e zucca."
     },
@@ -910,6 +1003,7 @@
      "format": "1 кг",
      "desc_ru": "Этот рис очищается каменными жерновами традиционным способом, что позволяет сохранить его уникальный цвет и питательные свойства. Он идеально подходит для приготовления салатов с рисом, тортини, гарниров к блюдам из рыбы и морепродуктов.",
      "page": 30,
+     "image_lighting": [49.9, 90.8, 66.2],
      "image": "images/catalog/ris/chernyy-ris-venere-optom.jpg",
      "desc_it": "Questo riso viene pelato con mulino a pietra con un metodo tradizionale, per conservare il suo colore particolare e le caratteristiche nutrizionali. È ideale per insalate di riso, tortini, contorno per pesce e crostacei."
     }
@@ -956,6 +1050,7 @@
      "format": "25 кг",
      "spec": "W 250/260 · P/L 0,55 · FN 280/300",
      "page": 34,
+     "image_lighting": [52, 87.6, 53, -16],
      "image": "images/catalog/muka/muka-iz-myagkikh-sortov-pshenitsy-tipa-00-sacco-celeste-optom.jpg"
     },
     {
@@ -966,6 +1061,7 @@
      "format": "25 кг",
      "spec": "W 490/520 · P/L 0,6 · FN 280/300",
      "page": 34,
+     "image_lighting": [52, 87.6, 53, -16],
      "image": "images/catalog/muka/muka-iz-myagkikh-sortov-pshenitsy-tipa-00-luna-nera-optom.jpg"
     },
     {
@@ -976,6 +1072,7 @@
      "format": "25 кг",
      "spec": "W 240/270 · P/L 0,50/0,60 · FN 280/300",
      "page": 34,
+     "image_lighting": [52, 87.6, 53, -16],
      "image": "images/catalog/muka/muchnaya-smes-dlya-neapolitanskoy-pitstsy-pizza-tonda-alla-napoletana-optom.jpg"
     },
     {
@@ -986,6 +1083,7 @@
      "format": "10 кг",
      "spec": "W 490/520 · P/L 0,6 · FN 280/300",
      "page": 34,
+     "image_lighting": [52, 87.6, 53, -16],
      "image": "images/catalog/muka/muka-iz-myagkikh-sortov-pshenitsy-tipa-00-biga-madre-ricca-optom.jpg"
     },
     {
@@ -996,6 +1094,7 @@
      "format": "25 кг",
      "spec": "W 280/300 · P/L 0,55 · FN 280/300",
      "page": 34,
+     "image_lighting": [52, 87.6, 53, -16],
      "image": "images/catalog/muka/muka-iz-myagkikh-sortov-pshenitsy-tipa-00-sacco-viola-optom.jpg"
     },
     {
@@ -1006,6 +1105,7 @@
      "format": "25 кг",
      "spec": "W 490/520 · P/L 0,6 · FN 280/300",
      "page": 34,
+     "image_lighting": [50, 87.8, 53, -15],
      "image": "images/catalog/muka/muchnaya-smes-dlya-rimskoy-pinsy-farina-per-pizza-romana-optom.jpg"
     }
    ],
@@ -1151,7 +1251,8 @@
      "desc_ru": "Самые спелые помидоры в нежнейшем томатном соусе.",
      "usage_ru": "Могут использоваться для приготовления пиццы, фокаччи, соусов и заправок.",
      "page": 40,
-     "image": "images/catalog/ovoshchi/ochishchennye-pomidory-v-sobstvennom-soku-optom.jpg",
+     "image": "images/catalog/ovoshchi/ochishchennye-pomidory-v-sobstvennom-soku-optom-source-hd.webp",
+     "image_width": 1800,
      "desc_it": "Pomodori di perfetta maturazione conservati in una densa e delicata salsina di pomodoro.",
      "usage_it": "Possono essere utilizzati per pizze, focacce, sughi, salse e condimenti in genere."
     },
@@ -1166,7 +1267,8 @@
      "desc_ru": "Свежие протертые помидоры, готовые к употреблению.",
      "usage_ru": "Это прекрасная готовая основа для приготовления пиццы, соусов.",
      "page": 40,
-     "image": "images/catalog/ovoshchi/svezhie-protertye-pomidory-optom.jpg",
+     "image": "images/catalog/ovoshchi/svezhie-protertye-pomidory-optom-source-hd.webp",
+     "image_width": 1800,
      "desc_it": "Polpa di pomodoro cremosa già pronta.",
      "usage_it": "È una base ideale già pronta per pizze, sughi e salse."
     },
@@ -1180,7 +1282,8 @@
      "desc_ru": "Нарезанные дольками помидоры, высушенные на солнце; с травами и орегано в масле.",
      "usage_ru": "Хороши и как закуска, и как дополнение к блюдам из мяса, и как дополнение и украшение холодных блюд, ингредиент салатов, фокаччи, пиццы и выпечки.",
      "page": 41,
-     "image": "images/catalog/ovoshchi/sushenye-pomidory-optom.jpg",
+     "image": "images/catalog/ovoshchi/sushenye-pomidory-optom-source-hd.webp",
+     "image_width": 1800,
      "desc_it": "Pomodori tagliati ed essicati al sole, insaporiti con erbe aromatiche, origano, confezionati in olio.",
      "usage_it": "Ideali come antipasto per insaporire paste e carni e per guarnire e decorare"
     },
@@ -1194,7 +1297,8 @@
      "desc_ru": "Половинки помидоров, слегка подсушенные на жарком летнем солнце; в масле с чесноком и листьями свежего базилика.",
      "usage_ru": "Подходят для закусок, приготовления салата “Капрезе” с сыром Моццарелла, всех видов пасты, фокаччи, пиццы, теста для хлеба. Также подойдут для создания различных соусов к мясным или рыбным блюдам, гарнира для холодных закусок, салатов или для украшения блюд.",
      "page": 41,
-     "image": "images/catalog/ovoshchi/pomidory-svezhie-polusushenye-optom.jpg",
+     "image": "images/catalog/ovoshchi/pomidory-svezhie-polusushenye-optom-source-hd.webp",
+     "image_width": 1800,
      "desc_it": "Pomodori interi semi secchi tagliati a metà, parzialmente asciugati al caldo sole estivo, conditi con olio, aglio e basilico fresco.",
      "usage_it": "Sono ideali come antipasto e con mozzarella per caprese, con ogni tipo di pasta, sulla focaccia, sulla pizza, nel pane, per la preparazione di salse, per accompagnare piatti di carne e di pesce, per guarnire piatti freddi, insalate e per ogni tipo di decorazione."
     },
@@ -1236,7 +1340,8 @@
      "desc_ru": "Редкий сорт жёлтых томатов “Piennolo Vesuviano”, который выращивают на склонах Везувия. Подсушенные половинки помидоров в масле с солью и базиликом. Содержание витамина Е в жёлтых томатах превосходит в 3 раза этот показатель для красных томатов.",
      "usage_ru": "Обычно добавляются в салаты, блюда из рыбы и морепродуктов, ризотто, соусы; используются как украшение в азиатской кухне. Прекрасно подходят для спагетти с мидиями и ризотто с морепродуктами.",
      "page": 42,
-     "image": "images/catalog/ovoshchi/pomidory-cherri-zheltye-polusushenye-optom.jpg",
+     "image": "images/catalog/ovoshchi/pomidory-cherri-zheltye-polusushenye-optom-source-hd.webp",
+     "image_width": 1800,
      "desc_it": "Variante rara di pomodorini gialli del «Piennolo Vesuviano» tagliati a metà, asciugati e conditi con sale, aglio, basilico e conservati in olio. Il suo contenuto di vitamine è 3 volte superiore a quello del pomodoro rosso.",
      "usage_it": "Si utilizzano con insalate, piatti di pesce, frutti di mare, salse, risotti e per decorazioni nella cucina asiatica. Ideali per spaghetti alle vongole."
     },
@@ -1264,6 +1369,7 @@
      ],
      "desc_ru": "Помидоры неаполитанские Casa Marazzo выращиваются в контролируемых условиях. Прежде чем быть упакованными в банку, томаты очищаются вручную и проходят тщательный отбор. Обработка в течение нескольких часов после сбора урожая позволяет сохранить все свойства и аромат созревших на солнце помидоров. Пелати Marazzo являются кошерным продуктом. Casa Marrazzo - это семейная компания, которой на протяжении трех поколений удается сохранять ароматы и вкусы продукции, растущей на уникальной по своим характеристикам и красоте территории. Компания находится в регионе Агро Сарнезе-Ночерино, расположенном между Салерно и Неаполем. История компании началась с дедушки Паскуале и продолжилась его сыном Кармине, а затем Терезой и Джерардо. В каждом продукте Casa Marazzo заключены ценности,воспоминания и страсть к своему делу, которые передаются от отца к детям.",
      "page": 43,
+     "image_lighting": [50.1, 91.2, 82.6],
      "image": "images/catalog/ovoshchi/pomidory-ochishchennye-marrazzo-optom.jpg",
      "desc_it": "I pomodori Napoli Casa Marrazzo, provenienti da coltivazioni controllate dal seme alla raccolta, vengono selezionati da mani esperte, pelati a mano poi confezionati. Lavorati a poche ore dalla raccolta, mantengono integre tutte le proprietà e i profumi della materia prima maturata al sole per dare ancora più sapore alle tue ricette. Prodotto certificato Kosher. Casa Marrazzo è una famiglia, che da tre generazioni conserva i sapori di un territorio generoso e unico per caratteristiche e bellezza. L’azienda si trova nell’Agro Sarnese Nocerino (tra Salerno e Napoli). Tutto nasce da nonno Pasquale per continuare con suo figlio Carmine e dopo di lui Teresa e Gerardo. In ogni prodotto sono racchiusi i valori e i ricordi che si tramandano da padre in figli e la passione con cui trascorrono le calde giornate di lavoro e l’allegro riposo a fine giornata tutti insieme attorno alla tavola imbandita."
     },
@@ -1276,6 +1382,7 @@
       "Жестяная банка 3 кг"
      ],
      "page": 43,
+     "image_lighting": [49.9, 91.4, 74.7],
      "image": "images/catalog/ovoshchi/pomidory-ochishchennye-gentile-optom.jpg"
     },
     {
@@ -1287,6 +1394,7 @@
       "Жестяная банка 3 кг"
      ],
      "page": 43,
+     "image_lighting": [49.7, 91.2, 72.0],
      "image": "images/catalog/ovoshchi/passata-iz-zheltykh-pomidorov-marrazzo-optom.jpg"
     },
     {
@@ -1299,7 +1407,8 @@
      "desc_ru": "Артишоки с черенком, приготовленные в масле с добавлением петрушки, орегано и чеснока.",
      "usage_ru": "Прекрасны как закуска, гарнир к горячим блюдам, дополнение к холодным закускам, мясным блюдам и салатам; ингредиент пиццы, ризотто, блинчиков и супа, фокаччи или пирога.",
      "page": 44,
-     "image": "images/catalog/ovoshchi/artishoki-v-masle-po-rimski-optom.jpg",
+     "image": "images/catalog/ovoshchi/artishoki-v-masle-po-rimski-optom-source-hd.webp",
+     "image_width": 1800,
      "desc_it": "Carciofi preparati lasciando un pezzetto di gambo e cucinati con prezzemolo, aglio, origano e olio.",
      "usage_it": "Sono ottimi come antipasto, come contorno caldo, nelle insalate, sulle pizze, nella pasta, nel risotto, nelle crepes, nelle zuppe, sulle focaccia, con la carne e come farciture per qualsiasi tipo di torta salata.secondi a base di pesce."
     },
@@ -1313,7 +1422,8 @@
      "desc_ru": "Артишоки, разрезанные на четыре части, в подсолнечном масле.",
      "usage_ru": "Идеальны и как закуска, и как начинка для пиццы или блинчиков, и как дополнение к салатам и холодным блюдам. Также хороши как гарнир к любому блюду.",
      "page": 44,
-     "image": "images/catalog/ovoshchi/dolki-artishokov-v-podsolnechnom-masle-optom.jpg",
+     "image": "images/catalog/ovoshchi/dolki-artishokov-v-podsolnechnom-masle-optom-source-hd.webp",
+     "image_width": 1800,
      "desc_it": "Carciofi interi tagliati in quattro spicchi e confezionati in olio.",
      "usage_it": "Ideali come antipasto e contorno, ottimi sulla pizza e per arricchire piatti freddi, paste, insalate, crepes e qualsiasi piatto in genere."
     },
@@ -1327,7 +1437,8 @@
      "desc_ru": "Отборные свежие артишоки без верхних грубых лепестков, (невареные) в масле с мятой, базиликом и орегано.",
      "usage_ru": "Идеальны как закуска или как ингредиент салата, гарнир к первым блюдам, таким как ризотто, паста и супы. Могут использоваться и при приготовлении пиццы.",
      "page": 44,
-     "image": "images/catalog/ovoshchi/artishoki-po-krestyanski-v-masle-optom.jpg",
+     "image": "images/catalog/ovoshchi/artishoki-po-krestyanski-v-masle-optom-source-hd.webp",
+     "image_width": 1800,
      "desc_it": "I carciofi freschi di prima qualità vengono selezionati e privati delle foglie più dure e confezionati crudi in olio con menta, basilico e origano.",
      "usage_it": "Ottimi come antipasto tal quali, nelle insalate, come guarnizione di primi piatti come ad esempio risotti, paste e zuppe. Ideali anche sulla pizza e come contorno."
     },
@@ -1341,7 +1452,8 @@
      "desc_ru": "Карликовые артишоки, очищенные от верхних жестких лепестков, обжаренные на гриле, консервированные в оливковом масле первого холодного отжима.",
      "usage_ru": "Хороши как закуска сами по себе или как ингредиент салата. Они также могут стать прекрасным гарниром или использоваться в приготовлении пиццы.",
      "page": 44,
-     "image": "images/catalog/ovoshchi/artishoki-po-krestyanski-v-masle-mini-optom.jpg",
+     "image": "images/catalog/ovoshchi/artishoki-po-krestyanski-v-masle-mini-optom-source-hd.webp",
+     "image_width": 1800,
      "desc_it": "Varietà di carciofi di piccole dimensioni privati delle foglie più dure, grigliati e confezionati in olio extravergine d’oliva",
      "usage_it": "Ottimi come antipasto tal quali e nelle insalate. Ideali anche sulla pizza e come contorno."
     },
@@ -1355,7 +1467,8 @@
      "desc_ru": "Оливки из Чериньолы в рассоле обладают очень деликатным вкусом и плотной консистенцией, а размер этой оливки является одним из самых крупных в мире.",
      "usage_ru": "Хороши сами по себе как аперитив, при подаче закусок и для приготовления многих других блюд.",
      "page": 45,
-     "image": "images/catalog/ovoshchi/olivki-zelenye-bella-di-cherinola-optom.jpg",
+     "image": "images/catalog/ovoshchi/olivki-zelenye-bella-di-cherinola-optom-softbox.webp",
+     "image_width": 1254,
      "desc_it": "L’oliva di Cerignola in salamoia ha un gusto delicato e la polpa carnosa ma la cosa che più colpisce sono le sue dimensioni che la rendono l’oliva più grande al mondo.",
      "usage_it": "Da gustare da sola come aperitivo o servita tra gli antipasti, per apprezzarne tutto il gusto e la consistenza."
     },
@@ -1369,7 +1482,8 @@
      "desc_ru": "Крупные сицилийские оливки в нежном рассоле.",
      "usage_ru": "На кухне им можно найти любое применение: они могут стать дополнением к закускам, ингредиентом салата.",
      "page": 45,
-     "image": "images/catalog/ovoshchi/olivki-nochellara-i-nochellara-kolossal-optom.jpg",
+     "image": "images/catalog/ovoshchi/olivki-nochellara-i-nochellara-kolossal-optom-softbox.webp",
+     "image_width": 1254,
      "desc_it": "Olive siciliane di grande pezzatura conservate in salamoia.",
      "usage_it": "Sono ideali per qualsiasi utilizzo in cucina, per accompagnare aperitivi e per arricchire insalate miste."
     },
@@ -1383,7 +1497,8 @@
      "desc_ru": "Греческие гигантские оливки — это крупные оливки с мясистой мякотью и насыщенным, слегка фруктовым вкусом.",
      "usage_ru": "Отлично подходят для закусок, салатов, брускетт и средиземноморских блюд. Греческие гигантские оливки можно использовать для приготовления соусов, тапенад, а также в качестве гарнира для пиццы, мясных и рыбных блюд.",
      "page": 45,
-     "image": "images/catalog/ovoshchi/olivki-grecheskie-gigantskie-optom.jpg",
+     "image": "images/catalog/ovoshchi/olivki-grecheskie-gigantskie-optom-softbox.webp",
+     "image_width": 1254,
      "desc_it": "Le olive greche giganti sono olive di grandi dimensioni, dalla polpa carnosa e dal sapore intenso e leggermente fruttato.",
      "usage_it": "Perfette per antipasti, insalate, bruschette e piatti mediterranei. Si prestano anche alla preparazione di salse, tapenade o come guarnizione per pizze e piatti di carne e pesce."
     },
@@ -1397,7 +1512,8 @@
      "desc_ru": "Темные крупные оливки с мясистой мякотью, ярким запахом и мягким, нежным вкусом с легкой горчинкой.",
      "usage_ru": "Эти оливки можно использовать в качестве аперитива или как гарнир к горячим блюдам из рыбы или мяса.",
      "page": 45,
-     "image": "images/catalog/ovoshchi/olivki-kalamata-extra-large-optom.jpg",
+     "image": "images/catalog/ovoshchi/olivki-kalamata-extra-large-optom-softbox.webp",
+     "image_width": 1254,
      "desc_it": "Olive grandi scure con polpa carnosa. Hanno l’aroma unico e un gusto morbido e delicato con una leggera amarezza.",
      "usage_it": "Si possono degustare in aperitivo o come accompagnamento di secondi piatti di carne e di pesce."
     },
@@ -1411,7 +1527,8 @@
      "desc_ru": "Крупные сицилийские оливки в нежном рассоле.",
      "usage_ru": "На кухне им можно найти любое применение: они могут стать дополнением к закускам, ингредиентом салата.",
      "page": 45,
-     "image": "images/catalog/ovoshchi/masliny-bella-di-cherinola-optom.jpg",
+     "image": "images/catalog/ovoshchi/masliny-bella-di-cherinola-optom-softbox.webp",
+     "image_width": 1254,
      "desc_it": "Olive siciliane di grande pezzatura conservate in salamoia.",
      "usage_it": "Sono ideali per qualsiasi utilizzo in cucina, per accompagnare aperitivi e per arricchire insalate miste."
     },
@@ -1425,7 +1542,8 @@
      "desc_ru": "Сорт Леччино - один из наиболее распространённых в Италии. Они более крупные, чем оливки сорта Taggiasca, соответственно, более сочные.",
      "usage_ru": "Эти оливки можно использовать в качестве аперитива или как гарнир к горячим блюдам из рыбы и мяса.",
      "page": 46,
-     "image": "images/catalog/ovoshchi/olivki-lechchino-v-rassole-optom.jpg",
+     "image": "images/catalog/ovoshchi/olivki-lechchino-v-rassole-optom-softbox.webp",
+     "image_width": 1254,
      "desc_it": "Leccino è la cultivar di olivo più ampiamente diffusa nel territorio italiano. Le olive sono più grandi e più carnose di quelle taggiasche.",
      "usage_it": "Si possono degustare in aperitivo, o in accompagnamento di secondi piatti di carne e di pesce."
     },
@@ -1439,7 +1557,8 @@
      "desc_ru": "Распространённый итальянский сорт. Оливки среднего и крупного размера с плотной мякотью и сбалансированным вкусом в масле.",
      "usage_ru": "Подходят для закусок, к мясу, рыбе и салатам. Готовы к употреблению.",
      "page": 46,
-     "image": "images/catalog/ovoshchi/olivki-lechchino-v-masle-optom.jpg",
+     "image": "images/catalog/ovoshchi/olivki-lechchino-v-masle-optom-softbox.webp",
+     "image_width": 1254,
      "desc_it": "Cultivar italiana molto diffusa. Olive medio-grandi, polpa compatta e gusto equilibrato, conservate sott’olio per mantenerne aroma e qualità.",
      "usage_it": "Ideali come antipasto o aperitivo, perfette con carne, pesce e insalate. Pronte al consumo."
     },
@@ -1453,7 +1572,8 @@
      "desc_ru": "Маленькие чёрные оливки сорта Таджаска (Taggiasca) отбираются по размеру и консервируются в оливковом масле первого холодного отжима.",
      "usage_ru": "Прекрасно подходят для приготовления соусов; могут служить гарниром ко вторым блюдам из мяса и рыбы, особенно приготовленным на гриле или в духовке.",
      "page": 46,
-     "image": "images/catalog/ovoshchi/olivki-tadzhasskie-v-olivkovom-masle-extra-virgin-optom.jpg",
+     "image": "images/catalog/ovoshchi/olivki-tadzhasskie-v-olivkovom-masle-extra-virgin-optom-softbox.webp",
+     "image_width": 1254,
      "desc_it": "Raccolte a giusta maturazione le piccole olive nere della qualità Taggiasca, sono snocciolate e conservate in olio extravergine di oliva.",
      "usage_it": "Sono ideali per arricchire sughi e per accompagnare secondi piatti di carne e di pesce cucinati al forno."
     },
@@ -1467,7 +1587,8 @@
      "desc_ru": "Маленькие чёрные оливки сорта Таджаска (Taggiasca) отбираются по размеру и консервируются в нежном рассоле.",
      "usage_ru": "Прекрасно подходят для приготовления соусов; могут служить гарниром ко вторым блюдам из мяса и рыбы, особенно приготовленным на гриле или в духовке.",
      "page": 46,
-     "image": "images/catalog/ovoshchi/olivki-tadzhasskie-v-rassole-optom.jpg",
+     "image": "images/catalog/ovoshchi/olivki-tadzhasskie-v-rassole-optom-softbox.webp",
+     "image_width": 1254,
      "desc_it": "Raccolte a giusta maturazione le piccole olive nere della qualità Taggiasca, sono snocciolate e conservate in salamoia.",
      "usage_it": "Sono ideali per arricchire sughi e per accompagnare secondi piatti di carne e di pesce cucinati al forno."
     },
@@ -1481,7 +1602,8 @@
      "desc_ru": "Маленькие маслины сорта Таджаска (Taggiasca) отбираются по размеру и консервируются в масле.",
      "usage_ru": "Прекрасно подходят для приготовления соусов; могут служить гарниром ко вторым блюдам из мяса и рыбы, особенно приготовленным на гриле или в духовке.",
      "page": 46,
-     "image": "images/catalog/ovoshchi/olivki-tadzhasskie-v-masle-optom.jpg",
+     "image": "images/catalog/ovoshchi/olivki-tadzhasskie-v-masle-optom-softbox.webp",
+     "image_width": 1254,
      "desc_it": "Raccolte a giusta maturazione le piccole olive nere della qualità Taggiasca, sono snocciolate e conservate in olio.",
      "usage_it": "Sono ideali per arricchire sughi e per accompagnare secondi piatti di carne e di pesce cucinati al forno."
     },
@@ -1495,7 +1617,8 @@
      "desc_ru": "Ольярола Гарганика — традиционный сорт оливок из Апулии (Гаргано). Плоды среднего размера, с деликатными фруктовыми нотами, оттенками миндаля и средиземноморских трав.",
      "usage_ru": "Подходит для употребления с рыбой, овощами, салатами и простыми блюдами.",
      "page": 46,
-     "image": "images/catalog/ovoshchi/olivki-olyarola-garganika-v-rassole-optom.jpg",
+     "image": "images/catalog/ovoshchi/olivki-olyarola-garganika-v-rassole-optom-softbox.webp",
+     "image_width": 1254,
      "desc_it": "L’Ogliarola Garganica è un’oliva tipica del Gargano. I frutti sono di dimensione medio-piccola con note fruttate leggere, mandorla e erbe mediterranee.",
      "usage_it": "Ideale in piatti di pesce, verdure, insalate e piatti semplici."
     },
@@ -1506,6 +1629,7 @@
      "producer": "Fratepietro",
      "format": "3 кг",
      "page": 47,
+     "image_lighting": [47.7, 76.8, 89.0],
      "image": "images/catalog/ovoshchi/masliny-v-rassole-bella-di-cherinola-optom.jpg"
     },
     {
@@ -1515,6 +1639,7 @@
      "producer": "Fratepietro",
      "format": "3 кг",
      "page": 47,
+     "image_lighting": [47.7, 76.8, 89.0],
      "image": "images/catalog/ovoshchi/olivki-bella-di-cherinola-optom.jpg"
     },
     {
@@ -1611,7 +1736,8 @@
      "desc_ru": "Традиционный лук, выращиваемый в городе Тропея, хрустящий и необыкновенно сладкий. Луковицы очищают и консервируют в кисло-сладком соусе.",
      "usage_ru": "Может использоваться как закуска, ингредиент салата или дополнение к холодным или горячим закускам и вторым блюдам из мяса.",
      "page": 49,
-     "image": "images/catalog/ovoshchi/krasnyy-luk-v-kislo-sladkom-souse-optom.jpg",
+     "image": "images/catalog/ovoshchi/krasnyy-luk-v-kislo-sladkom-souse-optom-source-hd.webp",
+     "image_width": 1800,
      "desc_it": "Le cipolle tipiche della città di Tropea si distinguono per la croccantezza e la straordinaria dolcezza. Esse vengono pelate e confezionate in agrodolce.",
      "usage_it": "Ideali come antipasto, in insalate consumate tal quali o riscaldate, ottime come contorno in secondi piatti a base di carne e di pesce."
     },
@@ -1625,7 +1751,8 @@
      "desc_ru": "Лук Бореттане – это особый сладкий сорт, отличающийся довольно мелкими хрустящими луковичками, название которого происходит от Боретто, небольшой зоны в провинции Реджио Эмилья.",
      "usage_ru": "Прекрасно подходит в качестве ингредиента салата, закуски или гарнира к колбасам и мясным блюдам.",
      "page": 49,
-     "image": "images/catalog/ovoshchi/luk-borettane-v-balzamicheskom-uksuse-optom.jpg",
+     "image": "images/catalog/ovoshchi/luk-borettane-v-balzamicheskom-uksuse-optom-source-hd.webp",
+     "image_width": 1800,
      "desc_it": "Le borettane sono una varietà di cipolle particolarmente dolci, croccanti e di piccole dimensioni che prendono il nome da Boretto, piccolo paese in provincia di Reggio Emilia.",
      "usage_it": "Ideali per aperitivi, insalate, come antipasto, contorno di salumi e piatti a base di carne."
     },
@@ -1639,7 +1766,8 @@
      "desc_ru": "Перец, очищенный от семян, нарезается дольками, а затем маринуется в собственном соку.",
      "usage_ru": "Может стать ярким гарниром для холодных закусок и блюд из мяса, ингредиентом пиццы, салата, подойдет для приготовления брускетты или сэндвичей.",
      "page": 50,
-     "image": "images/catalog/ovoshchi/dolki-krasnogo-i-zheltogo-pertsa-v-sobstvennom-soku-optom.jpg",
+     "image": "images/catalog/ovoshchi/dolki-krasnogo-i-zheltogo-pertsa-v-sobstvennom-soku-optom-softbox.webp",
+     "image_width": 1254,
      "desc_it": "Privati di torsolo e semi, i peperoni vengono tagliati a filetti e confezionati al naturale.",
      "usage_it": "Ideali per guarnire piatti freddi, insalate, secondi piatti a base di carne e per farcire pizze, bruschette e tramezzini."
     },
@@ -1653,7 +1781,8 @@
      "desc_ru": "Маленькие перчики в форме “капелек”, очень яркие и декоративные.",
      "usage_ru": "Прекрасно сочетаются в холодных закусках с другими продуктами в масле или уксусе, например, артишоками, луковичками, грибами. Также они хороши с брускеттами, гриссини и пармской ветчиной.",
      "page": 50,
-     "image": "images/catalog/ovoshchi/perchinki-kapelki-v-rassole-optom.jpg",
+     "image": "images/catalog/ovoshchi/perchinki-kapelki-v-rassole-optom-softbox.webp",
+     "image_width": 1254,
      "desc_it": "Sono preparati con eccezionali varietà di peperoni con bacche coloratissime, di piccole dimensioni, molto decorative.",
      "usage_it": "Si abbinano a tutti i prodotti sott’olio e sott’aceto come peperoni, funghi, carciofi e cipolline per creare un buonissimo aperitivo. Accompagnatelo con delle bruschette di pane, grissini e prosciutto crudo.",
      "subtitle_it": "GOCCE DI PEPERONI (Rosse o Gialle)"
@@ -1682,7 +1811,8 @@
      "desc_ru": "Фасоль сорта «Каннеллини» в собственном соку.",
      "usage_ru": "Будет прекрасной холодной закуской, ингредиентом салата или гарниром.",
      "page": 51,
-     "image": "images/catalog/ovoshchi/fasol-kannellini-optom.jpg",
+     "image": "images/catalog/ovoshchi/fasol-kannellini-optom-source-hd.webp",
+     "image_width": 1800,
      "desc_it": "Fagioli cannellini confezionati al naturale.",
      "usage_it": "Ideali come antipasto caldo, per arricchire insalate e per qualsiasi tipo di contorno."
     },
@@ -1697,7 +1827,8 @@
      "desc_ru": "Продукт, получаемый из еще не цветущей брокколи. Молодые листья, обжаренные в подсолнечном масле с чесноком и острым красным перцем.",
      "usage_ru": "Прекрасно подойдет в качестве гарнира к блюдам из свинины и в качестве ингредиента пасты из коротких макарон, которая подается с колбасками, или традиционной неаполетанской пиццы.",
      "page": 51,
-     "image": "images/catalog/ovoshchi/brokkoli-po-neapolitanski-friarelli-optom.jpg",
+     "image": "images/catalog/ovoshchi/brokkoli-po-neapolitanski-friarelli-optom-source-hd.webp",
+     "image_width": 1800,
      "desc_it": "Brocolletti dall’infiorescenza appena sviluppata, cotti in olio di girasole e insaporiti con aglio e peperoncino.",
      "usage_it": "Ottimi per accompagnare carni di maiale e per condire la pasta corta insieme alla salsiccia."
     },
@@ -1711,7 +1842,8 @@
      "desc_ru": "Обжаренные на гриле очищенные от кожицы половинки сладкого красного и желтого сочного болгарского перца в собственном соку.",
      "usage_ru": "Идеальны как закуска, гарнир, ингредиент для приготовления ризотто или, если нарезать мелкими кусочками - дополнение к пасте. Может служить и гарниром к мясным блюдам на гриле.",
      "page": 52,
-     "image": "images/catalog/ovoshchi/obzharennyy-na-grile-perets-optom.jpg",
+     "image": "images/catalog/ovoshchi/obzharennyy-na-grile-perets-optom-source-hd.webp",
+     "image_width": 1800,
      "desc_it": "Peperoni rossi e gialli dalla polpa dolce e carnosa, vengono detorsolati, puliti dalle reminescenze, tagliati a metà e grigliati a mano.",
      "usage_it": "Ideali come antipasto, nella pasta tagliati a julienne, da farcire con il riso. Ottimi per accompagnare secondi piatti a base di carne alla griglia, per farcire pizze e per insaporire zuppe."
     },
@@ -1725,7 +1857,8 @@
      "desc_ru": "Знаменит своим особенным, слегка пикантным вкусом, ярко красным цветом и сочной мякотью. Имеет нежный, сладковатый вкус, с ярким послевкусием дыма.",
      "usage_ru": "Можно подавать фаршированным тунцом, сыром, или как простую закуску.",
      "page": 52,
-     "image": "images/catalog/ovoshchi/obzharennyy-na-grile-perets-pikvillo-optom.jpg",
+     "image": "images/catalog/ovoshchi/obzharennyy-na-grile-perets-pikvillo-optom-source-hd.webp",
+     "image_width": 1800,
      "desc_it": "Sono noti per il loro sapore particolare e leggermente piccante. Il loro colore è rosso intenso, ed il sapore dolciastro, delicato al palato e con un certo retrogusto di arrostito.",
      "usage_it": "Si possono gustare ripieni di tonno, di formaggio o tal quali come contorno."
     }
@@ -1816,7 +1949,8 @@
      ],
      "desc_ru": "Собранный на землях агробиологической компании Д’Амико, он высушивается и упаковывается. Обладая нежным вкусом, идеально подходит для приправы многочисленных блюд.",
      "page": 56,
-     "image": "images/catalog/oregano/oregano-dikorastushchiy-optom-studio-white.webp",
+     "image": "images/catalog/oregano/oregano-dikorastushchiy-optom-studio-white-source-hd.webp",
+     "image_width": 1800,
      "desc_it": "Raccolto nelle terre dell’Azienda Agrobiologica D’Amico viene fatto essiccare e confezionato. Dal sapore delicato è ideale per condire numerosi piatti."
     }
    ],
@@ -1909,7 +2043,8 @@
      "desc_ru": "Крем из перемолотых белых грибов.",
      "usage_ru": "Прекрасно подходит для гарниров, ризотто, пасты, пиццы, фокаччи и пирожков.",
      "page": 61,
-     "image": "images/catalog/kremy-i-sousy/krem-iz-belykh-gribov-optom.jpg",
+     "image": "images/catalog/kremy-i-sousy/krem-iz-belykh-gribov-optom-source-hd.webp",
+     "image_width": 1800,
      "desc_it": "Crema preparata con funghi porcini macinati finemente.",
      "usage_it": "È una base ideale per la preparazione di crepes, zuppe, paste, risotti, ravioli, secondi piatti, contorni, pizze, focacce e panini."
     },
@@ -1923,7 +2058,8 @@
      "desc_ru": "Крем приготовленный из отборных свежих мелко нарезанных шампиньонов с добавлением оливкового масла.",
      "usage_ru": "Прекрасно подходит для супов, пасты, блинов, равиоли, вторых блюд, гарниров, пиццы, фокаччи и выпечки, например, пирожков.",
      "page": 61,
-     "image": "images/catalog/kremy-i-sousy/krem-iz-shampinonov-optom.jpg",
+     "image": "images/catalog/kremy-i-sousy/krem-iz-shampinonov-optom-source-hd.webp",
+     "image_width": 1800,
      "desc_it": "Crema preparata con funghi champignon freschi di prima qualità macinati finemente con olio di oliva.",
      "usage_it": "È una base ideale per la preparazione di crepes, zuppe, paste, risotti, ravioli, secondi piatti, contorni, pizze, focacce e panini."
     },
@@ -1968,7 +2104,8 @@
      "desc_ru": "Крем из тыквы готовится из свежей тыквы, выращенной в лучших районах Италии. Крем имеет густую и бархатистую структуру.",
      "usage_ru": "Идеальная база для приготовления супов, блинов, ризотто, клецок, равиоли и первых блюд в целом. Также крем незаменим при приготовлении различной выпечки: пиццы, фокаччи, пирогов и пирожных.",
      "page": 62,
-     "image": "images/catalog/kremy-i-sousy/krem-iz-tykvy-optom.jpg",
+     "image": "images/catalog/kremy-i-sousy/krem-iz-tykvy-optom-source-hd.webp",
+     "image_width": 1800,
      "desc_it": "Crema di zucca fatta da zucche fresche provenienti dalle migliori zone italiane di produzione. La crema ha una struttura spessa e vellutata.",
      "usage_it": "È una base ideale per la preparazione di: zuppe, crepes, risotti, gnocchi,"
     },
@@ -1982,7 +2119,8 @@
      "desc_ru": "Соус, приготовленный из мелко нарезанных овощей: болгарского перца, оливок, моркови, маслин и каперсов, с добавлением острого молотого перца.",
      "usage_ru": "Подходит для любых блюд, прекрасно подходит для тостов и выпечки.",
      "page": 62,
-     "image": "images/catalog/kremy-i-sousy/sous-krasnyy-pikantnyy-optom.jpg",
+     "image": "images/catalog/kremy-i-sousy/sous-krasnyy-pikantnyy-optom-source-hd.webp",
+     "image_width": 1800,
      "desc_it": "Salsa a base di peperoni, olive verdi, carote, olive nere, capperi, carciofi e peperoncino molto piccante, il tutto tritato finemente.",
      "usage_it": "È ideale per ogni tipo di preparazione, ottima per toast farciti."
     },
@@ -2010,7 +2148,8 @@
      "desc_ru": "Крем приготовлен из перемолотых артишоков.",
      "usage_ru": "Является подходящей базой для супов, пасты, лазаньи, равиоли, ризотто, фокаччи, пиццы, блинов, пирожков и бутербродов.",
      "page": 63,
-     "image": "images/catalog/kremy-i-sousy/krem-iz-artishokov-optom.jpg",
+     "image": "images/catalog/kremy-i-sousy/krem-iz-artishokov-optom-source-hd.webp",
+     "image_width": 1800,
      "desc_it": "Crema preparata con carciofi macinati finemente.",
      "usage_it": "È una base ideale per la preparazione di zuppe, ravioli, paste, lasagne, risotti, focacce, pizze, crepes e panini."
     },
@@ -2024,7 +2163,8 @@
      "desc_ru": "Приготовлен на основе сушеных помидоров с добавлением анчоусов и базилика.",
      "usage_ru": "Подходит для супов, первых блюд с добавлением томатной пасты, овощей, пиццы с мясом, фокаччи и выпечки.",
      "page": 63,
-     "image": "images/catalog/kremy-i-sousy/krem-iz-sushenykh-pomidorov-optom.jpg",
+     "image": "images/catalog/kremy-i-sousy/krem-iz-sushenykh-pomidorov-optom-source-hd.webp",
+     "image_width": 1800,
      "desc_it": "Preparata con pomodori secchi, acciughe, basilico.",
      "usage_it": "È una base ideale per condire zuppe, primi piatti in aggiunta di polpa di pomodoro, verdure, carni, pizze, foccacce, panini."
     },
@@ -2052,7 +2192,8 @@
      "desc_ru": "Крем из перемолотых маслин с добавлением оливкового масла.",
      "usage_ru": "Подходит для приготовления равиоли, пельменей, супов, салатов, первых блюд из рыбы, ризотто, пиццы, пирожков, бутербродов и блинчиков.",
      "page": 64,
-     "image": "images/catalog/kremy-i-sousy/krem-iz-maslin-optom.jpg",
+     "image": "images/catalog/kremy-i-sousy/krem-iz-maslin-optom-source-hd.webp",
+     "image_width": 1800,
      "desc_it": "Crema preparata con olive nere macinate aggiungendo olio di oliva.",
      "usage_it": "È una base ideale per la preparazione di primi piatti, paste, risotti, pietanze a base di pesce, pizze, crepes, panini e focacce."
     },
@@ -2080,7 +2221,8 @@
      "desc_ru": "Крем из измельченных соленых анчоусов, выдержанных более четырех месяцев под прессом, с добавлением оливкового масла.",
      "usage_ru": "Удобен для приготовления салата Цезарь, первых и вторых блюд на основе рыбы, а также фокаччи, пиццы и пирожков.",
      "page": 65,
-     "image": "images/catalog/kremy-i-sousy/krem-iz-anchousov-optom.jpg",
+     "image": "images/catalog/kremy-i-sousy/krem-iz-anchousov-optom-softbox.webp",
+     "image_width": 1254,
      "desc_it": "Crema ottenuta macinando acciughe salate, tenute a maturazione per oltre quattro mesi sotto pressa con aggiunta di olio di oliva.",
      "usage_it": "Ideale per la preparazione di Caesar salad, primi e secondi piatti a base di pesce, focacce, pizze e pasticceria salata."
     },
@@ -2094,6 +2236,8 @@
      "desc_ru": "Соус приготовлен из овощей, подсолнечного масла, каперсов,свежего лука, горчичного порошка, острого перца и чеснока.",
      "usage_ru": "Идеален для мяса, приготовленного как на гриле, так и вареного. Хорошо подходит для приготовления бутербродов, брускетты, тостов и многого другого.",
      "page": 65,
+     "image_lighting": [53.2, 88.2, 45.9],
+     "image_secondary_shadow": [68, 66.8, 51],
      "image": "images/catalog/kremy-i-sousy/sous-tsyganskiy-optom.jpg",
      "desc_it": "Salsa preparata con verdure, olio di semi di girasole, cipolla, capperi, polvere di mostarda, aceto, peperoncino e aglio.",
      "usage_it": "Ottima per carni sia alla griglia che fredde o bollite. Farcitura ideale per panini, bruschette, toast e altro."
@@ -2108,6 +2252,8 @@
      "desc_ru": "Крем из сыров: Фонталь, Эмменталь, Грана Падано, Маасдам и Гауда, расплавленных в сливочном масле.",
      "usage_ru": "Прекрасно подходит для гарниров, ризотто, пасты, пиццы, фокаччи и пирожков.",
      "page": 65,
+     "image_lighting": [53.4, 76.2, 58.9],
+     "image_secondary_shadow": [55, 62, 38],
      "image": "images/catalog/kremy-i-sousy/sous-syrnyy-optom.jpg",
      "desc_it": "Crema preparata con Fontal, Emmental, Grana Padano, Maasdammer e Gouda fusi nel burro.",
      "usage_it": "È una preparazione ideale per paste, risotti, per guarnire pizze, focacce e panini e anche in sostituzione al burro."
@@ -2158,6 +2304,7 @@
      "producer": "Ristoris",
      "format": "320 г",
      "page": 67,
+     "image_lighting": [50.2, 91.0, 54.3],
      "image": "images/catalog/liniya-riteyl/gigantskie-olivki-optom.jpg"
     },
     {
@@ -2167,6 +2314,7 @@
      "producer": "Ristoris",
      "format": "295 г",
      "page": 67,
+     "image_lighting": [50.1, 91.0, 54.0],
      "image": "images/catalog/liniya-riteyl/olivki-tadzhasskie-optom.jpg"
     },
     {
@@ -2390,7 +2538,8 @@
      "desc_ru": "Отборные крупные и сочные сливы в сладком сиропе.",
      "usage_ru": "Чернослив в сиропе идеален для завтраков, фруктовых салатов, мороженого, блинчиков и других сладких блюд.",
      "page": 72,
-     "image": "images/catalog/frukty/chernosliv-v-sirope-optom-studio-white.webp",
+     "image": "images/catalog/frukty/chernosliv-v-sirope-optom-studio-white-source-hd.webp",
+     "image_width": 1800,
      "desc_it": "Prugne selezionate per pezzatura e qualità, scegliendo solo quelle con polpa carnosa e molto succosa. Vengono confezionate in acqua e zucchero.",
      "usage_it": "Ideali per la prima colazione, per decorare macedonie e gelati e per la preparazione di crepes e dolci in genere."
     },
@@ -2418,7 +2567,8 @@
      "desc_ru": "Смесь лесных ягод, характерных для Европейского региона: малина, ежевика, смородина и черника в сиропе.",
      "usage_ru": "Идеально подходит для приготовления блинчиков, тортов и выпечки; может служить ингредиентом фруктового салата или украшением мороженого или десертов, например, муссов и панна котты.",
      "page": 73,
-     "image": "images/catalog/frukty/lesnye-yagody-v-sirope-optom-studio-white.webp",
+     "image": "images/catalog/frukty/lesnye-yagody-v-sirope-optom-studio-white-source-hd.webp",
+     "image_width": 1800,
      "desc_it": "Mix di frutti di bosco: more, lamponi, mirtilli e ribes confezionati nel loro succo.",
      "usage_it": "Sono ideali per la preparazione di macedonie, crepes, torte, decorazioni di gelati, mousse e panne cotte."
     }
@@ -2491,7 +2641,8 @@
      ],
      "desc_ru": "Мостарду из апельсинов с корицей можно подавать к столу с Рикоттой, Маскарпоне или горьким шоколадом.",
      "page": 75,
-     "image": "images/catalog/dopolneniya-k-syram-i-myasnym-delikatesam/mostarda-iz-apelsinov-optom-studio-white.webp",
+     "image": "images/catalog/dopolneniya-k-syram-i-myasnym-delikatesam/mostarda-iz-apelsinov-optom-studio-white-source-hd.webp",
+     "image_width": 1800,
      "desc_it": "Con questa mostarda di arance e cannella si possono anche guarnire Ricotta, Mascarpone o cioccolato fondente."
     },
     {
@@ -2585,8 +2736,8 @@
      "name_it": "Brisket di manzo",
      "storage": "0°C/+4°C",
      "page": 78,
-     "image": "images/catalog/myasnye-delikatesy/brisket-iz-govyadiny-optom-studio-white.webp",
-     "image_width": 1254
+     "image": "images/catalog/myasnye-delikatesy/brisket-iz-govyadiny-optom-studio-white-source-hd.webp",
+     "image_width": 1800
     },
     {
      "slug": "pastrami-iz-govyadiny-optom",
@@ -2618,7 +2769,8 @@
      "name_it": "Petto d’anatra affumicato",
      "storage": "0°C/+4°C",
      "page": 78,
-     "image": "images/catalog/myasnye-delikatesy/grudka-utinaya-syrokopchenaya-optom-studio-white.webp"
+     "image": "images/catalog/myasnye-delikatesy/grudka-utinaya-syrokopchenaya-optom-studio-white-source-hd.webp",
+     "image_width": 1800
     },
     {
      "slug": "guanchale-optom",
@@ -2819,6 +2971,7 @@
      "producer": "Cecilia Rabassi",
      "format": "75 г",
      "page": 86,
+     "image_lighting": [54, 88.3, 45, -11.2],
      "image": "images/catalog/deserty/shokolad-molochnyy-bluemoon-optom.jpg"
     },
     {
@@ -2828,6 +2981,7 @@
      "producer": "Cecilia Rabassi",
      "format": "75 г",
      "page": 86,
+     "image_lighting": [54, 88.1, 45, -11.2],
      "image": "images/catalog/deserty/temnyy-shokolad-myway-optom.jpg"
     },
     {
@@ -2837,6 +2991,7 @@
      "producer": "Cecilia Rabassi",
      "format": "75 г",
      "page": 86,
+     "image_lighting": [54, 88.1, 45, -11.2],
      "image": "images/catalog/deserty/shokolad-s-fundukom-tomeetyou-optom.jpg"
     },
     {
@@ -2846,7 +3001,9 @@
      "producer": "Cecilia Rabassi",
      "format": "75 г",
      "page": 86,
-     "image": "images/catalog/deserty/molochnyy-shokolad-s-vysokim-soderzhaniem-kakao-optom.jpg"
+     "image_lighting": [54, 88.0, 44, -11.0],
+     "image": "images/catalog/deserty/molochnyy-shokolad-s-vysokim-soderzhaniem-kakao-optom-source-hd.webp",
+     "image_width": 1800
     },
     {
      "slug": "pasta-orekhovaya-brown-fragrance-optom",
@@ -2855,6 +3012,7 @@
      "producer": "Cecilia Rabassi",
      "format": "200 г",
      "page": 86,
+     "image_lighting": [49.8, 91.4, 63.2],
      "image": "images/catalog/deserty/pasta-orekhovaya-brown-fragrance-optom.jpg"
     },
     {
@@ -2864,6 +3022,7 @@
      "producer": "Cecilia Rabassi",
      "format": "200 г",
      "page": 86,
+     "image_lighting": [50.0, 91.4, 62.6],
      "image": "images/catalog/deserty/pasta-shokoladnaya-black-fragrance-optom.jpg"
     },
     {
@@ -2873,6 +3032,7 @@
      "producer": "Dolciaria Luigia",
      "format": "250 г",
      "page": 87,
+     "image_lighting": [26.3, 90.8, 20.2],
      "image": "images/catalog/deserty/khrustyashchaya-nuga-s-mindalem-optom.jpg"
     },
     {
@@ -2882,7 +3042,9 @@
      "producer": "Dolciaria Luigia",
      "format": "250 г",
      "page": 87,
-     "image": "images/catalog/deserty/myagkaya-nuga-s-mindalem-optom.jpg"
+     "image_lighting": [30.4, 91.2, 17.3],
+     "image": "images/catalog/deserty/myagkaya-nuga-s-mindalem-optom-source-hd.webp",
+     "image_width": 1800
     },
     {
      "slug": "myagkaya-nuga-s-fistashkami-optom",
@@ -2891,6 +3053,7 @@
      "producer": "Dolciaria Luigia",
      "format": "250 г",
      "page": 87,
+     "image_lighting": [26.5, 90.6, 18.1],
      "image": "images/catalog/deserty/myagkaya-nuga-s-fistashkami-optom.jpg"
     },
     {
@@ -2900,7 +3063,9 @@
      "producer": "Dolciaria Luigia",
      "format": "190 г",
      "page": 87,
-     "image": "images/catalog/deserty/praline-iz-nugi-optom.jpg"
+     "image_lighting": [47.4, 91.6, 30.8],
+     "image": "images/catalog/deserty/praline-iz-nugi-optom-source-hd.webp",
+     "image_width": 1800
     },
     {
      "slug": "praline-s-fistashkami-optom",
@@ -2909,7 +3074,9 @@
      "producer": "Dolciaria Luigia",
      "format": "190 г",
      "page": 88,
-     "image": "images/catalog/deserty/praline-s-fistashkami-optom.jpg"
+     "image_lighting": [49.3, 91.2, 28.9],
+     "image": "images/catalog/deserty/praline-s-fistashkami-optom-source-hd.webp",
+     "image_width": 1800
     },
     {
      "slug": "praline-s-kokosom-optom",
@@ -2918,7 +3085,9 @@
      "producer": "Dolciaria Luigia",
      "format": "190 г",
      "page": 88,
-     "image": "images/catalog/deserty/praline-s-kokosom-optom.jpg"
+     "image_lighting": [50.0, 91.8, 34.6],
+     "image": "images/catalog/deserty/praline-s-kokosom-optom-source-hd.webp",
+     "image_width": 1800
     },
     {
      "slug": "praline-s-kofe-optom",
@@ -2927,7 +3096,9 @@
      "producer": "Dolciaria Luigia",
      "format": "190 г",
      "page": 88,
-     "image": "images/catalog/deserty/praline-s-kofe-optom.jpg"
+     "image_lighting": [50.8, 91.4, 31.3],
+     "image": "images/catalog/deserty/praline-s-kofe-optom-source-hd.webp",
+     "image_width": 1800
     },
     {
      "slug": "praline-s-solenoy-karamelyu-optom",
@@ -2936,7 +3107,9 @@
      "producer": "Dolciaria Luigia",
      "format": "190 г",
      "page": 88,
-     "image": "images/catalog/deserty/praline-s-solenoy-karamelyu-optom.jpg"
+     "image_lighting": [50.7, 91.4, 33.2],
+     "image": "images/catalog/deserty/praline-s-solenoy-karamelyu-optom-source-hd.webp",
+     "image_width": 1800
     },
     {
      "slug": "pechene-bachi-di-dama-optom",
@@ -2945,7 +3118,9 @@
      "producer": "Dolciaria Luigia",
      "format": "150 г",
      "page": 88,
-     "image": "images/catalog/deserty/pechene-bachi-di-dama-optom.jpg"
+     "image_lighting": [50.0, 91.4, 43.2],
+     "image": "images/catalog/deserty/pechene-bachi-di-dama-optom-source-hd.webp",
+     "image_width": 1800
     },
     {
      "slug": "assorti-iz-tryufeley-optom",
@@ -2954,7 +3129,9 @@
      "producer": "Dolciaria Luigia",
      "format": "150 г",
      "page": 88,
-     "image": "images/catalog/deserty/assorti-iz-tryufeley-optom.jpg"
+     "image_lighting": [46.2, 91.6, 30.2],
+     "image": "images/catalog/deserty/assorti-iz-tryufeley-optom-source-hd.webp",
+     "image_width": 1800
     },
     {
      "slug": "khrustyashchiy-mindal-optom",
@@ -2963,7 +3140,9 @@
      "producer": "Dolciaria Luigia",
      "format": "200 г",
      "page": 89,
-     "image": "images/catalog/deserty/khrustyashchiy-mindal-optom.jpg"
+     "image_lighting": [51.3, 88.4, 39.7],
+     "image": "images/catalog/deserty/khrustyashchiy-mindal-optom-source-hd.webp",
+     "image_width": 1800
     },
     {
      "slug": "shokolad-s-apelsinom-optom",
@@ -2972,7 +3151,9 @@
      "producer": "Dolciaria Luigia",
      "format": "100 г",
      "page": 89,
-     "image": "images/catalog/deserty/shokolad-s-apelsinom-optom.jpg"
+     "image_lighting": [55.1, 91.6, 53.7],
+     "image": "images/catalog/deserty/shokolad-s-apelsinom-optom-source-hd.webp",
+     "image_width": 1800
     },
     {
      "slug": "molochnyy-shokolad-s-limonom-optom",
@@ -2981,7 +3162,9 @@
      "producer": "Dolciaria Luigia",
      "format": "100 г",
      "page": 89,
-     "image": "images/catalog/deserty/molochnyy-shokolad-s-limonom-optom.jpg"
+     "image_lighting": [54.8, 91.6, 56.2],
+     "image": "images/catalog/deserty/molochnyy-shokolad-s-limonom-optom-source-hd.webp",
+     "image_width": 1800
     },
     {
      "slug": "belyy-shokolad-s-fistashkovoy-kroshkoy-optom",
@@ -2990,7 +3173,9 @@
      "producer": "Dolciaria Luigia",
      "format": "100 г",
      "page": 89,
-     "image": "images/catalog/deserty/belyy-shokolad-s-fistashkovoy-kroshkoy-optom.jpg"
+     "image_lighting": [55.1, 91.4, 53.2],
+     "image": "images/catalog/deserty/belyy-shokolad-s-fistashkovoy-kroshkoy-optom-source-hd.webp",
+     "image_width": 1800
     },
     {
      "slug": "temnyy-shokolad-s-fistashkovoy-kroshkoy-optom",
@@ -2999,7 +3184,9 @@
      "producer": "Dolciaria Luigia",
      "format": "100 г",
      "page": 89,
-     "image": "images/catalog/deserty/temnyy-shokolad-s-fistashkovoy-kroshkoy-optom.jpg"
+     "image_lighting": [52.0, 91.6, 50.8],
+     "image": "images/catalog/deserty/temnyy-shokolad-s-fistashkovoy-kroshkoy-optom-source-hd.webp",
+     "image_width": 1800
     }
    ],
    "cover_pos": "left center"
@@ -3021,6 +3208,7 @@
      "format": "1 кг",
      "desc_ru": "Тесто, наполненное нежным белым шоколадом и лимонным ганашем с побережья Амальфи, пропитанное лимонным ликером Сорренто IGP и покрытое белым шоколадом, вызывает в воображении аромат побережья.",
      "page": 92,
+     "image_lighting": [50.0, 83.8, 90],
      "image": "images/catalog/prazdnichnaya-produktsiya/kulich-limonnoe-naslazhdenie-optom.jpg",
      "desc_it": "L’impasto del panettone farcito con delicata ganache al cioccolato bianco e limone della costiera, bagnato con liquore di limoni di Sorrento IGP e copertura al cioccolato bianco per rievocare il sapore della costiera."
     },
@@ -3032,6 +3220,7 @@
      "format": "1 кг",
      "desc_ru": "Мягкое тесто с нежным ганашем из сицилийской фисташки и вкусными крошками из темного шоколада, приправленными апельсиновым настоем.",
      "page": 92,
+     "image_lighting": [50.0, 83.8, 90],
      "image": "images/catalog/prazdnichnaya-produktsiya/kulich-fistashkovyy-optom.jpg",
      "desc_it": "L’impasto morbido del panettone è arricchito con ganache tenera al pistacchio siciliano e deliziose scaglie di cioccolato fondente aromatizzate al succo d’arancia."
     },
@@ -3043,6 +3232,7 @@
      "format": "1 кг",
      "desc_ru": "Нежное какао-тесто со вкусной начинкой из ганаша из 61%-ного темного шоколада и 16%-ного белого рома Ямайка, покрытое шоколадом и кусочками темного шоколада.",
      "page": 92,
+     "image_lighting": [50.3, 83.8, 90],
      "image": "images/catalog/prazdnichnaya-produktsiya/kulich-shokoladnyy-s-romom-optom.jpg",
      "desc_it": "Un delicato impasto al cacao con gustoso ripieno di ganache al cioccolato fondente 61% monorigine e Rhum Jamaique bianco 16°, con copertura al cioccolato e pezzi di cioccolato fondente."
     },
@@ -3054,6 +3244,7 @@
      "format": "1 кг",
      "desc_ru": "Мягкое дрожжевое тесто с кусочками рикотты из овечьего молока, кусочками темного шоколада и начинкой из фисташкового ганаша, пропитанное цитрусовым настоем. Сверху кулич украшен глазурью из белого шоколада и цукатами.",
      "page": 92,
+     "image_lighting": [50.1, 84.5, 90],
      "image": "images/catalog/prazdnichnaya-produktsiya/kulich-kassata-napoletana-optom.jpg",
      "desc_it": "Soffice impasto lievitato, nella sua versione napoletana,con pezzi di ricotta di pecora, pezzi di cioccolato fondente, una gustosa farcitura di ganache al pistacchio,aromatizzato con un infuso di agrumi. La parte superiore è decorata con cioccolato bianco e frutta candita."
     },
@@ -3065,6 +3256,7 @@
      "format": "1 кг",
      "desc_ru": "Мягкое тесто с лесным орехом, с кусочками пасты из лесного ореха и шоколада, с кремом из лесного ореха, покрытое белым шоколадом с крошкой фундука из Джиффони.",
      "page": 93,
+     "image_lighting": [50.4, 83.5, 90],
      "image": "images/catalog/prazdnichnaya-produktsiya/kulich-orekhovyy-optom.jpg",
      "desc_it": "Soffice impasto alla nocciola, arricchito con pasta di nocciola e pezzi di cioccolato, farcito con crema alla nocciola e ricoperto da cioccolato bianco e granella di nocciole di Giffoni."
     },
@@ -3076,6 +3268,7 @@
      "format": "1 кг",
      "desc_ru": "Мягкое дрожжевое тесто, вдохновлённое классическим десертом рикотта‑груша, с начинкой из крема рикотта и кусочками полузасахаренных груш, покрытое белым шоколадом с кусочками груш.",
      "page": 93,
+     "image_lighting": [49.0, 82.8, 90],
      "image": "images/catalog/prazdnichnaya-produktsiya/kulich-rikotta-i-grusha-optom.jpg",
      "desc_it": "Soffice impasto lievitato ispirato alla torta classica ricotta e pera, con farcitura di crema alla ricotta e pezzi di pere semicandite, infuso alle pere e copertura di cioccolato bianco con pere."
     },
@@ -3087,6 +3280,7 @@
      "format": "1 кг",
      "desc_ru": "Нежное какао‑тесто с кусочками настоящего шоколада, вдохновлённое знаменитым тортом «Захер», с начинкой из абрикосового джема из абрикосов сорта «pellecchiella» с Везувия и ванильным настоем, покрытое шоколадом.",
      "page": 93,
+     "image_lighting": [49.8, 84.5, 90],
      "image": "images/catalog/prazdnichnaya-produktsiya/kulich-zakher-optom.jpg",
      "desc_it": "Impasto delicato al cacao con pezzi di puro cioccolato, ispirato al celebre dolce viennese “Sacher”, arricchito con confettura di albicocche “qualità pellecchiella” del Vesuvio e infuso alla vaniglia, e coperto da uno strato di cioccolato."
     },
@@ -3098,7 +3292,9 @@
      "format": "1 кг",
      "desc_ru": "Мягкое тесто с кусочками вкусной шоколадной пасты Джандуя, пропитанное ванилью. Фисташковая глазурь и декоративные шоколадные шарики делают его идеальным подарком на Рождество.",
      "page": 93,
-     "image": "images/catalog/prazdnichnaya-produktsiya/kulich-rozhdestvo-optom.jpg",
+     "image_lighting": [60, 89.9, 48, 3],
+     "image": "images/catalog/prazdnichnaya-produktsiya/kulich-rozhdestvo-optom-source-hd.webp",
+     "image_width": 1800,
      "desc_it": "Un soffice impasto farcito con pezzetti di gustosa Gianduja e bagnato alla vaniglia. La glassa al pistacchio e le palline decorative di cioccolato lo rendono un dono perfetto per le festività natalizie."
     },
     {
@@ -3108,6 +3304,7 @@
      "producer": "Pasticceria De Vivo",
      "format": "1 кг",
      "page": 94,
+     "image_lighting": [49, 76.4, 49, -13],
      "image": "images/catalog/prazdnichnaya-produktsiya/nabor-fantaziya-optom.jpg"
     },
     {
@@ -3117,6 +3314,7 @@
      "producer": "Pasticceria De Vivo",
      "format": "400 г",
      "page": 94,
+     "image_lighting": [49, 68, 70, -18],
      "image": "images/catalog/prazdnichnaya-produktsiya/bauletto-limonnoe-naslazhdenie-optom.jpg"
     },
     {
@@ -3126,6 +3324,7 @@
      "producer": "Pasticceria De Vivo",
      "format": "400 г",
      "page": 94,
+     "image_lighting": [49, 67, 70, -18],
      "image": "images/catalog/prazdnichnaya-produktsiya/bauletto-yogurt-i-mandarin-optom.jpg"
     },
     {
@@ -3135,6 +3334,7 @@
      "producer": "Caucci",
      "format": "750 г",
      "page": 95,
+     "image_lighting": [48, 82.4, 59],
      "image": "images/catalog/prazdnichnaya-produktsiya/kulich-traditsionnyy-optom.jpg"
     },
     {
@@ -3144,6 +3344,7 @@
      "producer": "Caucci",
      "format": "750 г",
      "page": 95,
+     "image_lighting": [49, 87.6, 58],
      "image": "images/catalog/prazdnichnaya-produktsiya/kulich-s-shokoladom-i-apelsinom-optom.jpg"
     },
     {
@@ -3153,6 +3354,7 @@
      "producer": "Caucci",
      "format": "750 г",
      "page": 95,
+     "image_lighting": [53.2, 91.4, 56.2],
      "image": "images/catalog/prazdnichnaya-produktsiya/kulich-s-lesnymi-yagodami-optom.jpg"
     },
     {
@@ -3162,6 +3364,7 @@
      "producer": "Caucci",
      "format": "750 г",
      "page": 95,
+     "image_lighting": [49, 82.6, 58],
      "image": "images/catalog/prazdnichnaya-produktsiya/kulich-s-shokoladom-optom.jpg"
     },
     {
@@ -3171,6 +3374,7 @@
      "producer": "Caucci",
      "format": "750 г",
      "page": 95,
+     "image_lighting": [54, 87.5, 56],
      "image": "images/catalog/prazdnichnaya-produktsiya/kulich-s-shokoladom-i-inzhirom-optom.jpg"
     },
     {
@@ -3180,6 +3384,7 @@
      "producer": "Caucci",
      "format": "750 г",
      "page": 95,
+     "image_lighting": [49, 88.5, 60],
      "image": "images/catalog/prazdnichnaya-produktsiya/kulich-s-shokoladom-i-grushey-optom.jpg"
     },
     {
@@ -3189,7 +3394,7 @@
      "producer": "Delizia",
      "format": "1 кг",
      "page": 96,
-     "image": "images/catalog/prazdnichnaya-produktsiya/kulich-konka-doro-optom.jpg"
+     "image": "images/catalog/prazdnichnaya-produktsiya/kulich-konka-doro-optom-original-shadow.webp"
     },
     {
      "slug": "bauletto-panbrillo-optom",
@@ -3198,7 +3403,7 @@
      "producer": "Pasticceria Delizia",
      "format": "1 кг",
      "page": 96,
-     "image": "images/catalog/prazdnichnaya-produktsiya/bauletto-panbrillo-optom.jpg"
+     "image": "images/catalog/prazdnichnaya-produktsiya/bauletto-panbrillo-optom-original-shadow.webp"
     },
     {
      "slug": "kulich-sitsiliya-optom",
@@ -3207,7 +3412,8 @@
      "producer": "Delizia",
      "format": "1 кг",
      "page": 96,
-     "image": "images/catalog/prazdnichnaya-produktsiya/kulich-sitsiliya-optom.jpg"
+     "image": "images/catalog/prazdnichnaya-produktsiya/kulich-sitsiliya-optom-original-shadow.webp",
+     "image_width": 1800
     },
     {
      "slug": "kulich-traditsionnyy-delizia-optom",
@@ -3216,7 +3422,7 @@
      "producer": "Delizia",
      "format": "1 кг",
      "page": 97,
-     "image": "images/catalog/prazdnichnaya-produktsiya/kulich-traditsionnyy-delizia-optom.jpg"
+     "image": "images/catalog/prazdnichnaya-produktsiya/kulich-traditsionnyy-delizia-optom-original-shadow.webp"
     },
     {
      "slug": "kulich-nino-gratsiano-optom",
@@ -3225,7 +3431,7 @@
      "producer": "Delizia",
      "format": "1 кг",
      "page": 97,
-     "image": "images/catalog/prazdnichnaya-produktsiya/kulich-nino-gratsiano-optom.jpg"
+     "image": "images/catalog/prazdnichnaya-produktsiya/kulich-nino-gratsiano-optom-original-shadow.webp"
     },
     {
      "slug": "kulich-fistashkovyy-delizia-optom",
@@ -3234,7 +3440,7 @@
      "producer": "Delizia",
      "format": "1 кг",
      "page": 97,
-     "image": "images/catalog/prazdnichnaya-produktsiya/kulich-fistashkovyy-delizia-optom.jpg"
+     "image": "images/catalog/prazdnichnaya-produktsiya/kulich-fistashkovyy-delizia-optom-original-shadow.webp"
     },
     {
      "slug": "kulich-s-shokoladom-i-grushey-delizia-optom",
@@ -3243,7 +3449,7 @@
      "producer": "Delizia",
      "format": "1 кг",
      "page": 97,
-     "image": "images/catalog/prazdnichnaya-produktsiya/kulich-s-shokoladom-i-grushey-delizia-optom.jpg"
+     "image": "images/catalog/prazdnichnaya-produktsiya/kulich-s-shokoladom-i-grushey-delizia-optom-original-shadow.webp"
     },
     {
      "slug": "kulich-traditsionnyy-pasticceria-andreotti-optom",
@@ -3252,7 +3458,7 @@
      "producer": "Pasticceria Andreotti",
      "format": "1 кг",
      "page": 98,
-     "image": "images/catalog/prazdnichnaya-produktsiya/kulich-traditsionnyy-pasticceria-andreotti-optom.jpg"
+     "image": "images/catalog/prazdnichnaya-produktsiya/kulich-traditsionnyy-pasticceria-andreotti-optom-soft-shadow.webp"
     },
     {
      "slug": "kulich-s-kaplyami-solenoy-karameli-i-shokoladom-optom",
@@ -3261,7 +3467,7 @@
      "producer": "Banchini",
      "format": "1 кг",
      "page": 99,
-     "image": "images/catalog/prazdnichnaya-produktsiya/kulich-s-kaplyami-solenoy-karameli-i-shokoladom-optom.jpg"
+     "image": "images/catalog/prazdnichnaya-produktsiya/kulich-s-kaplyami-solenoy-karameli-i-shokoladom-optom-soft-shadow.webp"
     },
     {
      "slug": "kulich-s-abrikosom-i-shokoladom-optom",
@@ -3270,7 +3476,7 @@
      "producer": "Banchini",
      "format": "1 кг",
      "page": 99,
-     "image": "images/catalog/prazdnichnaya-produktsiya/kulich-s-abrikosom-i-shokoladom-optom.jpg"
+     "image": "images/catalog/prazdnichnaya-produktsiya/kulich-s-abrikosom-i-shokoladom-optom-soft-shadow.webp"
     },
     {
      "slug": "kulich-s-shokoladom-i-grushey-banchini-optom",
@@ -3279,7 +3485,7 @@
      "producer": "Banchini",
      "format": "1 кг",
      "page": 99,
-     "image": "images/catalog/prazdnichnaya-produktsiya/kulich-s-shokoladom-i-grushey-banchini-optom.jpg"
+     "image": "images/catalog/prazdnichnaya-produktsiya/kulich-s-shokoladom-i-grushey-banchini-optom-soft-shadow.webp"
     },
     {
      "slug": "pan-doro-gurme-optom",
@@ -3288,6 +3494,7 @@
      "producer": "Albertengo",
      "format": "1 кг",
      "page": 100,
+     "image_lighting": [49.2, 91.4, 89.1],
      "image": "images/catalog/prazdnichnaya-produktsiya/pan-doro-gurme-optom.jpg"
     }
    ],
