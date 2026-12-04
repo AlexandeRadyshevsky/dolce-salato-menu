@@ -1372,9 +1372,6 @@ img[src*="/spagetti-fiordimonte-optom-frontal-v2"] {
   isolation: isolate;
   background: #fff;
 }
-.prod-img.oil-studio {
-  position: sticky;
-}
 .oil-studio::before {
   content: '';
   position: absolute;
@@ -1992,9 +1989,14 @@ img[src*="/spagetti-fiordimonte-optom-frontal-v2"] {
     gap: 16px;
     padding: 0 12px 0 var(--pad);
   }
-  .h-logo,
+  .h-logo {
+    flex: 0 1 auto;
+    min-width: 0;
+    height: 34px;
+  }
   .h-logo .logo {
     height: 34px;
+    max-width: 100%;
   }
   .h-search,
   .h-cta {
@@ -2005,6 +2007,7 @@ img[src*="/spagetti-fiordimonte-optom-frontal-v2"] {
   }
   .h-burger {
     display: grid;
+    flex: none;
   }
   .layout {
     grid-template-columns: 1fr;
@@ -2220,7 +2223,8 @@ img[src*="/spagetti-fiordimonte-optom-frontal-v2"] {
     grid-template-columns: 1fr;
   }
   .prod-img {
-    position: static;
+    position: relative;
+    top: auto;
   }
   .facts div {
     grid-template-columns: 120px 1fr;
