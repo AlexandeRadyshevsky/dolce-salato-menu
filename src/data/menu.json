@@ -65,6 +65,7 @@
      "format": "500 мл",
      "desc_ru": "Из 100% итальянских оливок Оно воплощает в себе инновации и традиции. Его особенность заключается в сохранении органолептических свойств оливок благодаря особым процессам производства, транспортировки и розлива в условиях отсутствия света и кислорода. Таким образом, это масло имеет длительный срок годности в том числе благодаря тому, что бутылка из темного стекла замедляет окисление и старение продукта. Рекомендуем сочетать с красным мясом, брускеттой, супами из бобовых, пиццей.",
      "page": 7,
+     "image_lighting": [43.7, 90.0, 23.0],
      "image": "images/catalog/olivkovoe-maslo/olivkovoe-maslo-extra-virgin-buio-optom-lamortazza-studio.jpg",
      "image_width": 1600,
      "old_slugs": [
@@ -95,6 +96,7 @@
      "format": "250 мл · 1 л · 5 л",
      "desc_ru": "исключительно из Итальянских оливок",
      "page": 8,
+     "image_lighting": [49.9, 89.9, 31.0],
      "image": "images/catalog/olivkovoe-maslo/olivkovoe-maslo-extra-virgin-l-italiano-optom-lamortazza-studio.jpg",
      "image_width": 1600,
      "old_slugs": [
@@ -110,6 +112,7 @@
      "format": "250 мл",
      "desc_ru": "исключительно из Итальянских оливок Масло с добавлением белого трюфеля",
      "page": 8,
+     "image_lighting": [50.0, 90.0, 19.0],
      "image": "images/catalog/olivkovoe-maslo/olivkovoe-maslo-extra-virgin-al-tartufo-bianco-optom-lamortazza-studio.jpg",
      "image_width": 1600,
      "old_slugs": [
@@ -125,7 +128,7 @@
      "format": "250 мл",
      "desc_ru": "исключительно из Итальянских оливок Масло с добавлением черного трюфеля",
      "page": 8,
-     "image_lighting": [49.9, 91.4, 24.0],
+     "image_lighting": [50.0, 91.7, 22.0],
      "image": "images/catalog/olivkovoe-maslo/olivkovoe-maslo-extra-virgin-al-tartufo-optom-source-hd.webp",
      "image_width": 1800,
      "old_slugs": [
@@ -157,6 +160,7 @@
      "format": "250 мл · 500 мл",
      "desc_ru": "исключительно из Итальянских оливок",
      "page": 8,
+     "image_lighting": [50.0, 89.7, 23.0],
      "image": "images/catalog/olivkovoe-maslo/olivkovoe-maslo-extra-virgin-centenaria-optom-lamortazza-studio.jpg",
      "image_width": 1600,
      "old_slugs": [
@@ -214,7 +218,8 @@
      "producer": "Dolce&Salato",
      "format": "1 л",
      "page": 11,
-     "image_lighting": [51.1, 91.6, 73.7],
+     "image_lighting": [39.6, 91.2, 34.0],
+     "image_secondary_shadow": [69.1, 91.6, 24.5],
      "image": "images/catalog/olivkovoe-maslo/olivkovoe-maslo-extra-virgin-dolce-salato-optom-studio-source.webp",
      "image_width": 1700,
      "old_slugs": [
@@ -292,6 +297,7 @@
      "format": "500 мл",
      "desc_ru": "исключительно из итальянских оливок Это масло I.G.P. из оливок Nocellara del Belice, Cerasuola, Biancolilla создают, собирая вручную самые маленькие и самые зеленые оливки, выращенные исключительно в рощах компании «Case di Latomie». Его вкус можно охарактеризовать как слегка фруктовый, пряный, сбалансированно горький с приятным послевкусием зеленых томатов и артишоков. Благодаря своему свежему травянистому аромату, это масло идеально подойдет к блюдам из рыбы, к супам, к белому мясу, сырам.",
      "page": 14,
+     "image_lighting": [50.4, 89.7, 32.0],
      "image": "images/catalog/olivkovoe-maslo/olivkovoe-maslo-extra-virgin-centonze-sicilia-igp-optom-lamortazza-studio.jpg",
      "image_width": 1600,
      "old_slugs": [
@@ -330,7 +336,7 @@
      "producer": "Oleificio Raineri",
      "format": "250 мл",
      "page": 16,
-     "image_lighting": [49.9, 90.2, 29.2],
+     "image_lighting": [50.4, 89.4, 28.5],
      "image": "images/catalog/uksus/balzamicheskiy-uksus-iz-modeny-raineri-optom-source-hd.webp",
      "image_width": 1800
     },
@@ -341,7 +347,7 @@
      "producer": "Dolce&Salato",
      "format": "5 л",
      "page": 16,
-     "image_lighting": [49.8, 90.6, 69.7],
+     "image_lighting": [49.8, 90.1, 67.0],
      "image": "images/catalog/uksus/balzamicheskiy-uksus-iz-modeny-dolce-salato-optom-source-hd.webp",
      "image_width": 1800
     },
@@ -926,7 +932,8 @@
      "format": "2,5 кг",
      "subtitle_ru": "Категория «А», класс «Экстра»",
      "page": 29,
-     "image_lighting": [45.3, 91.2, 48.9],
+     "image_lighting": [45.0, 91.25, 45.0],
+     "image_shadow_crop": "100% 74.5%, 63.8% 74.5%, 63.8% 89.2%, 63.5% 90.2%, 62.5% 91.25%, 60.5% 91.5%, 28% 91.5%, 26.7% 91.2%, 26.5% 88%, 26.5% 74.5%, 0 74.5%",
      "image": "images/catalog/ris/ris-karnaroli-acquerello-optom.jpg"
     },
     {
@@ -937,7 +944,8 @@
      "format": "500 г",
      "subtitle_ru": "Категория «А», класс «Экстра»",
      "page": 29,
-     "image_lighting": [48.9, 91.2, 60.2],
+     "image_lighting": [48.9, 91.25, 53.0],
+     "image_shadow_crop": "100% 78.5%, 71.4% 78.5%, 71.4% 86.4%, 70.7% 87.6%, 68% 89%, 63% 90.25%, 56% 91.1%, 49% 91.45%, 42% 91.2%, 35% 90.6%, 30% 89.6%, 27% 88%, 26.3% 86.5%, 26.55% 78.5%, 0 78.5%",
      "image": "images/catalog/ris/ris-karnaroli-acquerello-vyderzhka-8-let-optom.jpg"
     },
     {
@@ -948,7 +956,8 @@
      "format": "1 кг",
      "subtitle_ru": "Категория «А», класс «Экстра»",
      "page": 29,
-     "image_lighting": [50.5, 90.6, 53.2],
+     "image_lighting": [50.5, 90.65, 47.0],
+     "image_shadow_crop": "100% 76.5%, 70.5% 76.5%, 70.5% 85.65%, 69% 87.2%, 66% 88.65%, 61% 90%, 55% 90.7%, 50% 90.95%, 44% 90.7%, 39% 90.05%, 34.75% 88.7%, 31.7% 87.2%, 30.55% 85.9%, 30.55% 76.5%, 0 76.5%",
      "image": "images/catalog/ris/ris-karnaroli-acquerello-vyderzhka-1-god-optom.jpg"
     },
     {
@@ -959,7 +968,8 @@
      "format": "500 г",
      "subtitle_ru": "Категория «А», класс «Экстра»",
      "page": 29,
-     "image_lighting": [49.2, 90.6, 60.5],
+     "image_lighting": [49.2, 90.85, 52.0],
+     "image_shadow_crop": "100% 77%, 71.6% 77%, 71.6% 86.55%, 70% 88.1%, 66% 89.5%, 61% 90.45%, 55% 91.05%, 49% 91.2%, 43% 90.95%, 36% 90.35%, 31% 89.35%, 28.1% 88%, 27.1% 86.45%, 27.5% 77%, 0 77%",
      "image": "images/catalog/ris/ris-karnaroli-acquerello-acquerello-optom.jpg"
     },
     {
@@ -969,7 +979,8 @@
      "format": "1 кг",
      "desc_ru": "Исключительно плотные, крупные удлиненные зерна с маленькой жемчужиной в центрею. Высокое содержание амилозы, изумительный баланс впитываемости жидкости и низкой потерей крахмала, отличная способность не развариваться во время приготовления - все эти качества делают рис карнароли «Королем» среди всех сортов итальянского риса.",
      "page": 30,
-     "image_lighting": [49.4, 90.0, 45.9],
+     "image_lighting": [49.4, 87.65, 41.0],
+     "image_shadow_crop": "100% 82%, 66.7% 82%, 66.6% 85.9%, 65.7% 87.45%, 63% 87.7%, 52% 87.45%, 45% 87.6%, 35.2% 87.9%, 32.25% 87.3%, 31.95% 85.8%, 31.95% 82%, 0 82%",
      "image": "images/catalog/ris/ris-karnaroli-valle-optom.jpg",
      "desc_it": "L’eccezionale compattezza dei suoi chicchi, grossi e allungati con piccola perla centrale, l’alto contenuto di amilosio, l’ottimo equilibrio tra buona capacità di assorbimento dei liquidi e bassa perdita di amido insieme all’eccezionale tenuta di cottura ne fanno il “Re” dei risi italiani."
     },
@@ -980,7 +991,7 @@
      "format": "1 кг",
      "desc_ru": "Рис сорта Мирай очень деликатно обрабатывают, что отражается на самом зернышке: оно гладкое и блестящее и не содержит вкраплений. Этот рис прекрасно подходит для приготовления разнообразных типичных блюд японской кухни.",
      "page": 30,
-     "image_lighting": [52.1, 91.4, 63.4],
+     "image_lighting": [51.5, 90.85, 59.0, -1.9],
      "image": "images/catalog/ris/ris-dlya-sushi-mirai-optom.jpg",
      "desc_it": "Il riso Mirai è sottoposto ad un’accurata lavorazione che lo rende splendido e brillante, senza impurità, già pronto per la preparazione di tante ricette tipiche della cucina giapponese."
     },
@@ -991,9 +1002,7 @@
      "format": "1 кг",
      "desc_ru": "Этот рис богат волокнами, минеральными солями и витаминами, в частности, железом. Идеально подходит для приготовления холодных салатов и гарниров к блюдам из мяса. Он хорошо сочетается с тыквой, сырами и рыбой.",
      "page": 30,
-     "image_lighting": [48.7, 91.4, 48.3],
-     "image_secondary_shadow": [50, 54, 38],
-     "image": "images/catalog/ris/krasnyy-ris-ermes-optom.jpg",
+     "image": "images/catalog/ris/krasnyy-ris-ermes-optom-studio.webp",
      "desc_it": "Questo riso è ricco di fibra, sali minerali, vitamine e soprattutto ferro. È ideale per insalate fredde, come condimento ai carni cotti. Si sposa bene anche con formaggi, pesce e zucca."
     },
     {

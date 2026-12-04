@@ -1371,16 +1371,21 @@ img[src*="/spagetti-fiordimonte-optom-frontal-v2"] {
   position: relative;
   isolation: isolate;
   background: #fff;
+  --contact-shadow:
+    radial-gradient(ellipse, rgb(26 22 17 / 47%), transparent 72%)
+      center / 68% 72% no-repeat,
+    radial-gradient(ellipse, rgb(26 22 17 / 18%), transparent 72%)
+      center / 100% 100% no-repeat;
 }
 .oil-studio::before {
   content: '';
   position: absolute;
   left: var(--oil-center);
-  top: var(--oil-base);
+  top: calc(var(--oil-base) - 0.3%);
   width: var(--oil-shadow-width);
-  height: 3%;
-  transform: translate(-46%, -35%);
-  background: radial-gradient(ellipse, rgb(26 22 17 / 27%), transparent 72%);
+  height: 3.4%;
+  transform: translate(-50%, -50%);
+  background: var(--contact-shadow);
   pointer-events: none;
 }
 .oil-studio img {
@@ -1463,6 +1468,38 @@ img[src*="/spagetti-fiordimonte-optom-frontal-v2"] {
 .studio-contact-pair img {
   z-index: 1;
 }
+:is(.studio-rice, .studio-dressing) {
+  --contact-shadow:
+    radial-gradient(
+      ellipse closest-side,
+      rgb(28 23 19 / 45%),
+      rgb(28 23 19 / 23%) 45%,
+      transparent 100%
+    ) center / 76% 65% no-repeat,
+    radial-gradient(
+      ellipse closest-side,
+      rgb(28 23 19 / 22%),
+      rgb(28 23 19 / 10%) 54%,
+      transparent 100%
+    ) center bottom / 100% 94% no-repeat;
+}
+:is(.studio-rice, .studio-dressing)::before,
+.studio-dressing.studio-contact-pair::after {
+  height: 5.2%;
+}
+.studio-rice::before {
+  top: calc(var(--oil-base) - 0.6%);
+}
+.studio-shadow-crop img {
+  clip-path: var(--shadow-crop);
+}
+.studio-rice img[src*="/ris-dlya-sushi-mirai-optom"] {
+  clip-path: polygon(
+    28.6% 8.15%, 75.8% 8.2%, 75.8% 90.1%, 28.7% 91.78%,
+    24.12% 89.2%, 24.05% 10.1%, 24.28% 9.4%, 25.6% 8.9%
+  );
+  filter: brightness(0.94);
+}
 .studio-softbox img {
   filter: contrast(1.025);
 }
@@ -1487,6 +1524,23 @@ img[src*="/spagetti-fiordimonte-optom-frontal-v2"] {
     rgb(255 255 255 / 21%),
     transparent 94%
   );
+}
+.studio-dressing {
+  --dressing-base: max(var(--oil-base), var(--secondary-base, var(--oil-base)));
+}
+.studio-dressing::before {
+  top: calc(var(--oil-base) - 0.65%);
+  width: calc(var(--oil-shadow-width) * 1.15);
+}
+.studio-dressing.studio-contact-pair::after {
+  top: calc(var(--secondary-base) - 0.65%);
+  width: calc(var(--secondary-width) * 1.15);
+}
+.studio-dressing img {
+  mask-image: linear-gradient(#000 var(--dressing-base), transparent calc(var(--dressing-base) + 1.5%));
+}
+.studio-dressing img[src*="-lamortazza-studio"] {
+  filter: none;
 }
 .package-shadow {
   isolation: isolate;

@@ -29,6 +29,8 @@ export function productImageFrame(product, className) {
   const [center, base, width, angle] = product.image_lighting;
   const isPackagedVegetable = /\/catalog\/(ovoshchi|liniya-riteyl)\//.test(product.image);
   const isVinegar = product.image.includes('/catalog/uksus/');
+  const isDressing = isVinegar || product.image.includes('/catalog/olivkovoe-maslo/');
+  const isRice = product.image.includes('/catalog/ris/');
   const isDessert = product.image.includes('/catalog/deserty/');
   const isHolidayProduct = product.image.includes('/catalog/prazdnichnaya-produktsiya/');
   const contactOnly = /\/catalog\/(ris|muka|deserty|prazdnichnaya-produktsiya|kremy-i-sousy)\//.test(product.image);
@@ -42,7 +44,9 @@ export function productImageFrame(product, className) {
 
   if (isPackagedVegetable || isVinegar) classes.push('studio-softbox');
   if (isPackagedVegetable) classes.push('studio-container');
+  if (isDressing) classes.push('studio-dressing');
   if (contactOnly) classes.push('studio-contact');
+  if (isRice) classes.push('studio-rice');
   if (isDessert) classes.push('studio-dessert');
   if (isHolidayProduct) classes.push('studio-holiday');
   if (product.image_secondary_shadow) {
@@ -51,6 +55,10 @@ export function productImageFrame(product, className) {
     style['--secondary-center'] = `${secondaryCenter}%`;
     style['--secondary-base'] = `${secondaryBase}%`;
     style['--secondary-width'] = `${secondaryWidth}%`;
+  }
+  if (product.image_shadow_crop) {
+    classes.push('studio-shadow-crop');
+    style['--shadow-crop'] = `polygon(0 0, 100% 0, ${product.image_shadow_crop})`;
   }
 
   return { className: classes.join(' '), style };
