@@ -144,7 +144,8 @@
      "format": "250 мл",
      "desc_ru": "Масло с добавлением перца чили исключительно из Итальянских оливок",
      "page": 8,
-     "image_lighting": [50.0, 90.7, 21.6],
+     "image_lighting": [50.0, 90.95, 24.0],
+     "image_shadow_crop": "100% 87.8%, 58.2% 87.8%, 57.98% 89.08%, 57.72% 89.65%, 57.2% 90.13%, 56.35% 90.4%, 54.6% 90.66%, 52.3% 90.82%, 49.7% 90.85%, 46.8% 90.78%, 44.65% 90.62%, 43.45% 90.35%, 42.8% 89.98%, 42.35% 89.45%, 41.82% 87.8%, 0 87.8%",
      "image": "images/catalog/olivkovoe-maslo/olivkovoe-maslo-extra-virgin-al-peperoncino-optom-studio-close.webp",
      "image_width": 1700,
      "old_slugs": [
