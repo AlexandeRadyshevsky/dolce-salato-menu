@@ -47,6 +47,7 @@ export function productImageFrame(product, className) {
   if (isDressing) classes.push('studio-dressing');
   if (contactOnly) classes.push('studio-contact');
   if (isRice) classes.push('studio-rice');
+  if (product.image.includes('/catalog/muka/')) classes.push('studio-flour');
   if (isDessert) classes.push('studio-dessert');
   if (isHolidayProduct) classes.push('studio-holiday');
   if (product.image_secondary_shadow) {

@@ -1060,7 +1060,7 @@
      "format": "25 кг",
      "spec": "W 250/260 · P/L 0,55 · FN 280/300",
      "page": 34,
-     "image_lighting": [52, 87.6, 53, -16],
+     "image_lighting": [53, 87.4, 46, -16],
      "image": "images/catalog/muka/muka-iz-myagkikh-sortov-pshenitsy-tipa-00-sacco-celeste-optom.jpg"
     },
     {
@@ -1071,7 +1071,7 @@
      "format": "25 кг",
      "spec": "W 490/520 · P/L 0,6 · FN 280/300",
      "page": 34,
-     "image_lighting": [52, 87.6, 53, -16],
+     "image_lighting": [53, 87.5, 46, -16],
      "image": "images/catalog/muka/muka-iz-myagkikh-sortov-pshenitsy-tipa-00-luna-nera-optom.jpg"
     },
     {
@@ -1082,7 +1082,7 @@
      "format": "25 кг",
      "spec": "W 240/270 · P/L 0,50/0,60 · FN 280/300",
      "page": 34,
-     "image_lighting": [52, 87.6, 53, -16],
+     "image_lighting": [53, 87.5, 46, -16],
      "image": "images/catalog/muka/muchnaya-smes-dlya-neapolitanskoy-pitstsy-pizza-tonda-alla-napoletana-optom.jpg"
     },
     {
@@ -1093,7 +1093,7 @@
      "format": "10 кг",
      "spec": "W 490/520 · P/L 0,6 · FN 280/300",
      "page": 34,
-     "image_lighting": [52, 87.6, 53, -16],
+     "image_lighting": [53, 87.6, 46, -16],
      "image": "images/catalog/muka/muka-iz-myagkikh-sortov-pshenitsy-tipa-00-biga-madre-ricca-optom.jpg"
     },
     {
@@ -1104,7 +1104,7 @@
      "format": "25 кг",
      "spec": "W 280/300 · P/L 0,55 · FN 280/300",
      "page": 34,
-     "image_lighting": [52, 87.6, 53, -16],
+     "image_lighting": [53, 87.5, 46, -16],
      "image": "images/catalog/muka/muka-iz-myagkikh-sortov-pshenitsy-tipa-00-sacco-viola-optom.jpg"
     },
     {
@@ -1115,7 +1115,7 @@
      "format": "25 кг",
      "spec": "W 490/520 · P/L 0,6 · FN 280/300",
      "page": 34,
-     "image_lighting": [50, 87.8, 53, -15],
+     "image_lighting": [51, 88, 46, -14],
      "image": "images/catalog/muka/muchnaya-smes-dlya-rimskoy-pinsy-farina-per-pizza-romana-optom.jpg"
     }
    ],

@@ -1410,6 +1410,39 @@ img[src*="/spagetti-fiordimonte-optom-frontal-v2"] {
   transform: translate(-50%, -50%) rotate(var(--contact-angle, 0deg));
   background: var(--contact-shadow);
 }
+.studio-flour:has(img[src*="sacco-viola-optom"]) {
+  --flour-shadow-strength: 1.65;
+  --flour-shadow-spread-offset: 0.8%;
+}
+.studio-flour::before {
+  top: calc(var(--oil-base) - 0.1%);
+  height: 5.2%;
+  background: radial-gradient(
+    ellipse closest-side,
+    rgb(29 24 20 / calc(34% * var(--flour-shadow-strength, 1))),
+    rgb(29 24 20 / calc(16% * var(--flour-shadow-strength, 1))) 46%,
+    transparent 100%
+  );
+}
+.studio-flour::after {
+  content: '';
+  position: absolute;
+  left: calc(var(--oil-center) + 1.6%);
+  top: calc(var(--oil-base) - 0.2% + var(--flour-shadow-spread-offset, 0%));
+  width: calc(var(--oil-shadow-width) * 1.16);
+  height: 10.5%;
+  transform: translate(-50%, -50%) rotate(calc(var(--contact-angle, 0deg) * 0.7));
+  background: radial-gradient(
+    ellipse closest-side,
+    rgb(33 27 21 / calc(24% * var(--flour-shadow-strength, 1))),
+    rgb(33 27 21 / calc(10% * var(--flour-shadow-strength, 1))) 52%,
+    transparent 100%
+  );
+  pointer-events: none;
+}
+.studio-flour img {
+  z-index: 1;
+}
 .studio-dessert::before {
   top: calc(var(--oil-base) - 0.15%);
   height: 3.9%;
