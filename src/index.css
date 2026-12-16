@@ -1358,6 +1358,45 @@ p {
 .p-card:hover .p-img img {
   transform: scale(1.04);
 }
+.scaled-packshot img,
+.scaled-packshot.studio-softbox::after {
+  transform-origin: center top;
+  scale: var(--packshot-scale);
+  translate: 0 var(--packshot-offset);
+}
+.p-card:hover .scaled-packshot img {
+  transform: none;
+}
+:is(.p-img, .prod-img) img:is(
+  [src*="/balzamicheskiy-uksus-iz-yablok-optom-packshot-"],
+  [src*="/uksus-iz-yablok-shampan-optom-packshot"]
+) {
+  mask-image:
+    linear-gradient(to right, transparent 17%, #000 33%, #000 67%, transparent 83%),
+    linear-gradient(to bottom, transparent, #000 2.5%, #000 97%, transparent);
+  mask-composite: intersect;
+}
+:is(.p-img, .prod-img) img[src*="/muka/"][src*="-packshot"] {
+  mask-image:
+    linear-gradient(to right, transparent 10%, #000 24%, #000 76%, transparent 90%),
+    linear-gradient(to bottom, transparent, #000 4%, #000 95%, transparent);
+  mask-composite: intersect;
+}
+img[src*="/malinovyy-uksus-optom-packshot"] {
+  mask: url('/images/catalog/uksus/malinovyy-uksus-optom-packshot-mask.svg') center / contain no-repeat;
+}
+img[src*="/klubnichnyy-uksus-optom-packshot"] {
+  mask: url('/images/catalog/uksus/klubnichnyy-uksus-optom-packshot-mask.svg') center / contain no-repeat;
+}
+img[src*="/svekolnyy-uksus-optom-packshot"] {
+  mask: url('/images/catalog/uksus/svekolnyy-uksus-optom-packshot-mask.svg') center / contain no-repeat;
+}
+img[src*="/yablochnyy-uksus-s-aromatnymi-travami-optom-packshot"] {
+  mask: url('/images/catalog/uksus/yablochnyy-uksus-s-aromatnymi-travami-optom-packshot-mask.svg') center / contain no-repeat;
+}
+img[src*="/yablochnyy-uksus-optom-packshot"] {
+  mask: url('/images/catalog/uksus/yablochnyy-uksus-optom-packshot-mask.svg') center / contain no-repeat;
+}
 :is(.p-img, .prod-img) img[src*="-original-shadow"] {
   mask-image: linear-gradient(to right, transparent 2%, #000 7%);
 }
@@ -1549,7 +1588,12 @@ img[src*="/spagetti-fiordimonte-optom-frontal-v2"] {
   pointer-events: none;
 }
 .studio-container::before {
-  height: 4.8%;
+  top: calc((var(--oil-base) - 0.3%) * var(--packshot-scale, 1) + var(--packshot-offset, 0%));
+  height: calc(4.8% * var(--packshot-scale, 1));
+}
+:is(.studio-container, .studio-dressing)::before {
+  left: calc(50% + (var(--oil-center) - 50%) * var(--packshot-scale, 1));
+  width: calc(var(--oil-shadow-width) * var(--packshot-scale, 1));
 }
 .studio-container::after {
   background: radial-gradient(
@@ -1562,12 +1606,13 @@ img[src*="/spagetti-fiordimonte-optom-frontal-v2"] {
   --dressing-base: max(var(--oil-base), var(--secondary-base, var(--oil-base)));
 }
 .studio-dressing::before {
-  top: calc(var(--oil-base) - 0.65%);
-  width: calc(var(--oil-shadow-width) * 1.15);
+  top: calc((var(--oil-base) - 0.65%) * var(--packshot-scale, 1) + var(--packshot-offset, 0%));
+  width: calc(var(--oil-shadow-width) * 1.15 * var(--packshot-scale, 1));
 }
 .studio-dressing.studio-contact-pair::after {
-  top: calc(var(--secondary-base) - 0.65%);
-  width: calc(var(--secondary-width) * 1.15);
+  left: calc(50% + (var(--secondary-center) - 50%) * var(--packshot-scale, 1));
+  top: calc((var(--secondary-base) - 0.65%) * var(--packshot-scale, 1) + var(--packshot-offset, 0%));
+  width: calc(var(--secondary-width) * 1.15 * var(--packshot-scale, 1));
 }
 .studio-dressing img {
   mask-image: linear-gradient(#000 var(--dressing-base), transparent calc(var(--dressing-base) + 1.5%));
@@ -1707,6 +1752,37 @@ img[src*="/spagetti-fiordimonte-optom-frontal-v2"] {
   border-radius: var(--radius);
 }
 .prod-img img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+.prod-gallery {
+  position: sticky;
+  top: calc(var(--header-h) + 20px);
+}
+.prod-gallery .prod-img {
+  position: relative;
+  top: auto;
+}
+.prod-gallery-thumbs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 10px;
+}
+.prod-gallery-thumbs button {
+  width: 58px;
+  height: 58px;
+  padding: 3px;
+  background: #fff;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  cursor: pointer;
+}
+.prod-gallery-thumbs button[aria-pressed="true"] {
+  border-color: var(--green);
+}
+.prod-gallery-thumbs img {
   width: 100%;
   height: 100%;
   object-fit: contain;
@@ -2309,7 +2385,8 @@ img[src*="/spagetti-fiordimonte-optom-frontal-v2"] {
   .prod {
     grid-template-columns: 1fr;
   }
-  .prod-img {
+  .prod-img,
+  .prod-gallery {
     position: relative;
     top: auto;
   }

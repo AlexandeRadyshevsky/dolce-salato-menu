@@ -1,11 +1,13 @@
+import { useState } from 'react';
 import { useLang, useProductText } from '../i18n.jsx';
-import { asset, categoryById, catPath, productImageFrame } from '../lib/catalog.js';
+import { asset, categoryById, catPath, productImageFrame, thumb } from '../lib/catalog.js';
 import { Crumbs, Eyebrow, ProductCard } from '../components/ui.jsx';
 import { IconArrow } from '../components/Icons.jsx';
 
 /* Страница товара: /catalog/<категория>/<товар>-optom/
    Все тексты — строго на языке сайта (итальянские из PDF-каталога). */
 export default function ProductPage({ data, cat, product, onPrice }) {
+  const [photoIndex, setPhotoIndex] = useState(0);
   const { t, name } = useLang();
   const pt = useProductText();
   const parent = cat.parent ? categoryById(data, cat.parent) : null;
@@ -14,6 +16,13 @@ export default function ProductPage({ data, cat, product, onPrice }) {
   const desc = pt.desc(product);
   const usage = pt.usage(product);
   const subtitle = pt.subtitle(product);
+  const photos = [product, ...(product.image_gallery ?? [])];
+  const photo = photos[photoIndex] ?? product;
+  const photoFrame = (
+    <div {...productImageFrame(photo, 'prod-img')}>
+      {photo.image && <img src={asset(photo.image)} alt={name(product)} />}
+    </div>
+  );
 
   const facts = [
     [t('Фасовка', 'Formato'), pt.format(product)],
@@ -36,11 +45,24 @@ export default function ProductPage({ data, cat, product, onPrice }) {
       />
 
       <article className="prod">
-        <div {...productImageFrame(product, 'prod-img')}>
-          {product.image && (
-            <img src={asset(product.image)} alt={name(product)} />
-          )}
-        </div>
+        {photos.length > 1 ? (
+          <div className="prod-gallery">
+            {photoFrame}
+            <div className="prod-gallery-thumbs" role="group" aria-label={t('Фото товара', 'Foto del prodotto')}>
+              {photos.map((item, index) => (
+                <button
+                  key={item.image}
+                  type="button"
+                  aria-label={t(`Фото ${index + 1}`, `Foto ${index + 1}`)}
+                  aria-pressed={photo === item}
+                  onClick={() => setPhotoIndex(index)}
+                >
+                  <img src={thumb(item.image)} alt="" />
+                </button>
+              ))}
+            </div>
+          </div>
+        ) : photoFrame}
         <div className="prod-info">
           <Eyebrow>{name(cat)}</Eyebrow>
           <h1 className="h2">{name(product)}</h1>

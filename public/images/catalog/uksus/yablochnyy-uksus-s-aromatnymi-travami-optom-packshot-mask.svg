@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1087" height="1447" viewBox="0 0 1087 1447">
+  <defs>
+    <radialGradient id="contact-shadow">
+      <stop offset=".38" stop-color="#fff" />
+      <stop offset="1" stop-color="#fff" stop-opacity="0" />
+    </radialGradient>
+  </defs>
+  <ellipse cx="530" cy="1323" rx="279" ry="55" fill="url(#contact-shadow)" />
+  <path fill="#fff" d="
+    M 453 118
+    C 451 96 483 87 543 87
+    C 598 87 631 94 633 109
+    L 633 129
+    Q 628 136 632 141
+    Q 634 149 629 154
+    Q 630 166 635 179
+    L 636 198
+    Q 636 207 623 211
+    C 626 272 632 319 634 381
+    C 637 397 641 403 654 409
+    C 677 419 682 431 682 452
+    L 685 1285
+    C 685 1327 650 1345 546 1347
+    C 445 1347 403 1325 403 1285
+    L 404 452
+    C 404 429 411 418 433 409
+    C 448 403 450 396 452 381
+    C 454 319 459 272 462 211
+    Q 449 208 449 199
+    L 450 181
+    Q 458 171 453 155
+    Q 452 146 458 142
+    Q 451 136 453 118
+    Z" />
+</svg>

@@ -66,6 +66,8 @@
      "desc_ru": "Из 100% итальянских оливок Оно воплощает в себе инновации и традиции. Его особенность заключается в сохранении органолептических свойств оливок благодаря особым процессам производства, транспортировки и розлива в условиях отсутствия света и кислорода. Таким образом, это масло имеет длительный срок годности в том числе благодаря тому, что бутылка из темного стекла замедляет окисление и старение продукта. Рекомендуем сочетать с красным мясом, брускеттой, супами из бобовых, пиццей.",
      "page": 7,
      "image_lighting": [43.7, 90.0, 23.0],
+     "image_bottle_bounds": [10, 90],
+     "image_bottle_volume": 500,
      "image": "images/catalog/olivkovoe-maslo/olivkovoe-maslo-extra-virgin-buio-optom-lamortazza-studio.jpg",
      "image_width": 1600,
      "old_slugs": [
@@ -82,6 +84,8 @@
      "format": "250 мл · 1 л · 5 л",
      "page": 8,
      "image_lighting": [49.8, 90.8, 32.4],
+     "image_bottle_bounds": [8.17, 91],
+     "image_bottle_volume": 1000,
      "image": "images/catalog/olivkovoe-maslo/olivkovoe-maslo-extra-virgin-primi-frutti-optom-studio-source.webp",
      "image_width": 1700,
      "old_slugs": [
@@ -97,6 +101,8 @@
      "desc_ru": "исключительно из Итальянских оливок",
      "page": 8,
      "image_lighting": [49.9, 89.9, 31.0],
+     "image_bottle_bounds": [4, 90],
+     "image_bottle_volume": 1000,
      "image": "images/catalog/olivkovoe-maslo/olivkovoe-maslo-extra-virgin-l-italiano-optom-lamortazza-studio.jpg",
      "image_width": 1600,
      "old_slugs": [
@@ -113,6 +119,8 @@
      "desc_ru": "исключительно из Итальянских оливок Масло с добавлением белого трюфеля",
      "page": 8,
      "image_lighting": [50.0, 90.0, 19.0],
+     "image_bottle_bounds": [18, 90],
+     "image_bottle_volume": 250,
      "image": "images/catalog/olivkovoe-maslo/olivkovoe-maslo-extra-virgin-al-tartufo-bianco-optom-lamortazza-studio.jpg",
      "image_width": 1600,
      "old_slugs": [
@@ -128,9 +136,10 @@
      "format": "250 мл",
      "desc_ru": "исключительно из Итальянских оливок Масло с добавлением черного трюфеля",
      "page": 8,
-     "image_lighting": [50.0, 91.7, 22.0],
-     "image": "images/catalog/olivkovoe-maslo/olivkovoe-maslo-extra-virgin-al-tartufo-optom-source-hd.webp",
-     "image_width": 1800,
+     "image": "images/catalog/olivkovoe-maslo/olivkovoe-maslo-extra-virgin-al-tartufo-optom-packshot.webp",
+     "image_width": 1254,
+     "image_bottle_bounds": [5.67, 90.5],
+     "image_bottle_volume": 250,
      "old_slugs": [
       "maslo-olivkovoe-al-tartufo-optom"
      ],
@@ -145,6 +154,8 @@
      "desc_ru": "Масло с добавлением перца чили исключительно из Итальянских оливок",
      "page": 8,
      "image_lighting": [50.0, 90.95, 24.0],
+     "image_bottle_bounds": [8.67, 90.83],
+     "image_bottle_volume": 250,
      "image_shadow_crop": "100% 87.8%, 58.2% 87.8%, 57.98% 89.08%, 57.72% 89.65%, 57.2% 90.13%, 56.35% 90.4%, 54.6% 90.66%, 52.3% 90.82%, 49.7% 90.85%, 46.8% 90.78%, 44.65% 90.62%, 43.45% 90.35%, 42.8% 89.98%, 42.35% 89.45%, 41.82% 87.8%, 0 87.8%",
      "image": "images/catalog/olivkovoe-maslo/olivkovoe-maslo-extra-virgin-al-peperoncino-optom-studio-close.webp",
      "image_width": 1700,
@@ -162,6 +173,8 @@
      "desc_ru": "исключительно из Итальянских оливок",
      "page": 8,
      "image_lighting": [50.0, 89.7, 23.0],
+     "image_bottle_bounds": [10, 89.5],
+     "image_bottle_volume": 500,
      "image": "images/catalog/olivkovoe-maslo/olivkovoe-maslo-extra-virgin-centenaria-optom-lamortazza-studio.jpg",
      "image_width": 1600,
      "old_slugs": [
@@ -178,6 +191,8 @@
      "desc_ru": "Исключительно из Таджасских оливок",
      "page": 9,
      "image_lighting": [49.9, 91.4, 34.3],
+     "image_bottle_bounds": [8.33, 91.67],
+     "image_bottle_volume": 750,
      "image": "images/catalog/olivkovoe-maslo/olivkovoe-maslo-extra-virgin-taggiasche-optom.jpg",
      "old_slugs": [
       "maslo-olivkovoe-iz-tadzhasskikh-olivok-optom"
@@ -193,6 +208,8 @@
      "desc_ru": "исключительно из итальянских оливок",
      "page": 9,
      "image_lighting": [49.9, 91.4, 31.6],
+     "image_bottle_bounds": [8.5, 91.5],
+     "image_bottle_volume": 250,
      "image": "images/catalog/olivkovoe-maslo/olivkovoe-maslo-extra-virgin-oro-di-frantoio-optom.jpg",
      "old_slugs": [
       "maslo-olivkovoe-oro-di-frantoio-optom"
@@ -207,6 +224,8 @@
      "format": "250 мл · 500 мл",
      "page": 10,
      "image_lighting": [49.9, 91.4, 46.7],
+     "image_bottle_bounds": [8.67, 91.67],
+     "image_bottle_volume": 500,
      "image": "images/catalog/olivkovoe-maslo/olivkovoe-maslo-extra-virgin-laudemio-optom.jpg",
      "old_slugs": [
       "maslo-olivkovoe-laudemio-optom"
@@ -219,10 +238,11 @@
      "producer": "Dolce&Salato",
      "format": "1 л",
      "page": 11,
-     "image_lighting": [39.6, 91.2, 34.0],
-     "image_secondary_shadow": [69.1, 91.6, 24.5],
-     "image": "images/catalog/olivkovoe-maslo/olivkovoe-maslo-extra-virgin-dolce-salato-optom-studio-source.webp",
-     "image_width": 1700,
+     "image_lighting": [50.0, 89.2, 31.3],
+     "image_bottle_bounds": [8.33, 89.5],
+     "image_bottle_volume": 1000,
+     "image": "images/catalog/olivkovoe-maslo/salatnoe-maslo-ekstra-dolce-salato-optom-source-hd.webp",
+     "image_width": 1800,
      "old_slugs": [
       "maslo-olivkovoe-dolce-salato-optom"
      ]
@@ -234,9 +254,12 @@
      "producer": "Dolce&Salato",
      "format": "1 л · 5 л",
      "page": 11,
-     "image_lighting": [50.0, 89.2, 31.3],
-     "image": "images/catalog/olivkovoe-maslo/salatnoe-maslo-ekstra-dolce-salato-optom-source-hd.webp",
-     "image_width": 1800
+     "image_lighting": [39.6, 91.2, 34.0],
+     "image_secondary_shadow": [69.1, 91.6, 24.5],
+     "image_bottle_bounds": [8.17, 91.33],
+     "image_bottle_volume": 5000,
+     "image": "images/catalog/olivkovoe-maslo/olivkovoe-maslo-extra-virgin-dolce-salato-optom-studio-source.webp",
+     "image_width": 1700
     },
     {
      "slug": "olivkovoe-maslo-extra-virgin-al-tartufo-bianco-geofoods-optom",
@@ -248,6 +271,8 @@
      "desc_ru": "исключительно из итальянских оливок",
      "page": 12,
      "image_lighting": [49.7, 90.6, 22.4],
+     "image_bottle_bounds": [8.33, 90.33],
+     "image_bottle_volume": 250,
      "image": "images/catalog/olivkovoe-maslo/olivkovoe-maslo-extra-virgin-al-tartufo-bianco-geofoods-optom-studio-source.webp",
      "image_width": 1700,
      "old_slugs": [
@@ -265,6 +290,8 @@
      "desc_ru": "исключительно из тосканских оливок Идеальное масло для приготовления деликатных и легких блюд. Имеет мягкий, сбалансированнй вкус, который отличает продукты Органик. Рекомендуется для заправки салатов, брускетт, рыбных блюд, а также для приготовления майонеза",
      "page": 13,
      "image_lighting": [49.7, 91.4, 23.0],
+     "image_bottle_bounds": [8.33, 91.67],
+     "image_bottle_volume": 500,
      "image": "images/catalog/olivkovoe-maslo/olivkovoe-maslo-extra-virgin-franci-bio-optom-studio-source.webp",
      "image_width": 1700,
      "old_slugs": [
@@ -282,6 +309,8 @@
      "desc_ru": "исключительно из итальянских оливок Легкий, свежий, нежный, элегантный фруктовый, с нотами белых фруктов и листьев артишока. Идеально подходит для нежнейших блюд из бобовых, домашней майонезной заправки, закусок из свежих овощей, рыбных блюд и тартаров из говядины",
      "page": 13,
      "image_lighting": [49.7, 91.4, 20.8],
+     "image_bottle_bounds": [8.17, 91.67],
+     "image_bottle_volume": 500,
      "image": "images/catalog/olivkovoe-maslo/olivkovoe-maslo-extra-virgin-delicate-optom-studio-source.webp",
      "image_width": 1700,
      "old_slugs": [
@@ -299,6 +328,8 @@
      "desc_ru": "исключительно из итальянских оливок Это масло I.G.P. из оливок Nocellara del Belice, Cerasuola, Biancolilla создают, собирая вручную самые маленькие и самые зеленые оливки, выращенные исключительно в рощах компании «Case di Latomie». Его вкус можно охарактеризовать как слегка фруктовый, пряный, сбалансированно горький с приятным послевкусием зеленых томатов и артишоков. Благодаря своему свежему травянистому аромату, это масло идеально подойдет к блюдам из рыбы, к супам, к белому мясу, сырам.",
      "page": 14,
      "image_lighting": [50.4, 89.7, 32.0],
+     "image_bottle_bounds": [10, 89.67],
+     "image_bottle_volume": 500,
      "image": "images/catalog/olivkovoe-maslo/olivkovoe-maslo-extra-virgin-centonze-sicilia-igp-optom-lamortazza-studio.jpg",
      "image_width": 1600,
      "old_slugs": [
@@ -360,9 +391,9 @@
      "format": "500 мл",
      "subtitle_ru": "Свежие яблоки (100%)",
      "page": 17,
-     "image_lighting": [49.5, 90.2, 24.6],
-     "image": "images/catalog/uksus/yablochnyy-uksus-optom-luggin-clear.webp",
-     "image_width": 1350
+     "image_bottle_bounds": [4.83, 94.83],
+     "image": "images/catalog/uksus/yablochnyy-uksus-optom-packshot.webp",
+     "image_width": 1087
     },
     {
      "slug": "yablochnyy-uksus-s-aromatnymi-travami-optom",
@@ -372,9 +403,9 @@
      "format": "250 мл",
      "subtitle_ru": "Свежие яблоки (90 %), садовые травы (10%)",
      "page": 17,
-     "image_lighting": [49.8, 89.6, 23.1],
-     "image": "images/catalog/uksus/yablochnyy-uksus-s-aromatnymi-travami-optom-luggin-clear.webp",
-     "image_width": 2200
+     "image_bottle_bounds": [6.17, 92.83],
+     "image": "images/catalog/uksus/yablochnyy-uksus-s-aromatnymi-travami-optom-packshot.webp",
+     "image_width": 1087
     },
     {
      "slug": "balzamicheskiy-uksus-iz-yablok-optom",
@@ -384,9 +415,19 @@
      "format": "250 мл",
      "subtitle_ru": "Свежие яблоки (75%), яблочный сок (25%)",
      "page": 17,
-     "image_lighting": [49.2, 90.4, 18.9],
-     "image": "images/catalog/uksus/balzamicheskiy-uksus-iz-yablok-optom-luggin-clear.webp",
-     "image_width": 1350
+     "image_bottle_bounds": [3, 94.67],
+     "image": "images/catalog/uksus/balzamicheskiy-uksus-iz-yablok-optom-packshot-1.webp",
+     "image_width": 1024,
+     "image_gallery": [
+      {
+       "image": "images/catalog/uksus/balzamicheskiy-uksus-iz-yablok-optom-packshot-2.webp",
+       "image_bottle_bounds": [3.67, 95.67]
+      },
+      {
+       "image": "images/catalog/uksus/balzamicheskiy-uksus-iz-yablok-optom-packshot-3.webp",
+       "image_bottle_bounds": [3.5, 94.33]
+      }
+     ]
     },
     {
      "slug": "uksus-iz-yablok-shampan-optom",
@@ -396,9 +437,9 @@
      "format": "500 мл",
      "subtitle_ru": "Свежие яблоки сорта Шампань (100%)",
      "page": 17,
-     "image_lighting": [49.2, 90.8, 24.9],
-     "image": "images/catalog/uksus/uksus-iz-yablok-shampan-optom-luggin-clear.webp",
-     "image_width": 1350
+     "image_bottle_bounds": [6.17, 93.5],
+     "image": "images/catalog/uksus/uksus-iz-yablok-shampan-optom-packshot.webp",
+     "image_width": 1086
     },
     {
      "slug": "svekolnyy-uksus-optom",
@@ -408,9 +449,9 @@
      "format": "250 мл",
      "subtitle_ru": "Свекла (100%)",
      "page": 18,
-     "image_lighting": [50.5, 89.2, 19.2],
-     "image": "images/catalog/uksus/svekolnyy-uksus-optom-luggin-clear.webp",
-     "image_width": 1350
+     "image_bottle_bounds": [4.83, 95.5],
+     "image": "images/catalog/uksus/svekolnyy-uksus-optom-packshot.webp",
+     "image_width": 1087
     },
     {
      "slug": "klubnichnyy-uksus-optom",
@@ -420,9 +461,9 @@
      "format": "250 мл",
      "subtitle_ru": "Свежая клубника (100%)",
      "page": 18,
-     "image_lighting": [48.0, 90.4, 19.5],
-     "image": "images/catalog/uksus/klubnichnyy-uksus-optom-luggin-clear.webp",
-     "image_width": 1350
+     "image_bottle_bounds": [4.67, 95.5],
+     "image": "images/catalog/uksus/klubnichnyy-uksus-optom-packshot.webp",
+     "image_width": 1087
     },
     {
      "slug": "yablochnyy-uksus-s-buzinoy-optom",
@@ -432,6 +473,7 @@
      "format": "250 мл",
      "subtitle_ru": "Свежие яблоки (90 %), цветы бузины (10%)",
      "page": 18,
+     "image_bottle_bounds": [10.33, 89.5],
      "image_lighting": [47.5, 89.4, 23.4],
      "image": "images/catalog/uksus/yablochnyy-uksus-s-buzinoy-optom-luggin-clear.webp",
      "image_width": 1350
@@ -444,9 +486,9 @@
      "format": "250 мл",
      "subtitle_ru": "Свежая малина (100%)",
      "page": 18,
-     "image_lighting": [49.9, 89.4, 19.2],
-     "image": "images/catalog/uksus/malinovyy-uksus-optom-luggin-clear.webp",
-     "image_width": 1350
+     "image_bottle_bounds": [5.83, 94.5],
+     "image": "images/catalog/uksus/malinovyy-uksus-optom-packshot.webp",
+     "image_width": 1086
     },
     {
      "slug": "uksus-yablochnyy-s-bazilikom-optom",
@@ -456,9 +498,9 @@
      "format": "250 мл",
      "subtitle_ru": "Свежие яблоки (90 %), базилик (10%)",
      "page": 18,
-     "image_lighting": [49.9, 89.4, 24.0],
-     "image": "images/catalog/uksus/uksus-yablochnyy-s-bazilikom-optom-luggin-clear.webp",
-     "image_width": 1350
+     "image_bottle_bounds": [5, 94.17],
+     "image": "images/catalog/uksus/uksus-yablochnyy-s-bazilikom-optom-packshot.webp",
+     "image_width": 1122
     }
    ]
   },
@@ -1060,8 +1102,8 @@
      "format": "25 кг",
      "spec": "W 250/260 · P/L 0,55 · FN 280/300",
      "page": 34,
-     "image_lighting": [53, 87.4, 46, -16],
-     "image": "images/catalog/muka/muka-iz-myagkikh-sortov-pshenitsy-tipa-00-sacco-celeste-optom.jpg"
+     "image": "images/catalog/muka/muka-iz-myagkikh-sortov-pshenitsy-tipa-00-sacco-celeste-optom-packshot.webp",
+     "image_width": 1122
     },
     {
      "slug": "muka-iz-myagkikh-sortov-pshenitsy-tipa-00-luna-nera-optom",
@@ -1071,8 +1113,8 @@
      "format": "25 кг",
      "spec": "W 490/520 · P/L 0,6 · FN 280/300",
      "page": 34,
-     "image_lighting": [53, 87.5, 46, -16],
-     "image": "images/catalog/muka/muka-iz-myagkikh-sortov-pshenitsy-tipa-00-luna-nera-optom.jpg"
+     "image": "images/catalog/muka/muka-iz-myagkikh-sortov-pshenitsy-tipa-00-luna-nera-optom-packshot.webp",
+     "image_width": 1122
     },
     {
      "slug": "muchnaya-smes-dlya-neapolitanskoy-pitstsy-pizza-tonda-alla-napoletana-optom",
@@ -1082,8 +1124,8 @@
      "format": "25 кг",
      "spec": "W 240/270 · P/L 0,50/0,60 · FN 280/300",
      "page": 34,
-     "image_lighting": [53, 87.5, 46, -16],
-     "image": "images/catalog/muka/muchnaya-smes-dlya-neapolitanskoy-pitstsy-pizza-tonda-alla-napoletana-optom.jpg"
+     "image": "images/catalog/muka/muchnaya-smes-dlya-neapolitanskoy-pitstsy-pizza-tonda-alla-napoletana-optom-packshot.webp",
+     "image_width": 1122
     },
     {
      "slug": "muka-iz-myagkikh-sortov-pshenitsy-tipa-00-biga-madre-ricca-optom",
@@ -1093,8 +1135,8 @@
      "format": "10 кг",
      "spec": "W 490/520 · P/L 0,6 · FN 280/300",
      "page": 34,
-     "image_lighting": [53, 87.6, 46, -16],
-     "image": "images/catalog/muka/muka-iz-myagkikh-sortov-pshenitsy-tipa-00-biga-madre-ricca-optom.jpg"
+     "image": "images/catalog/muka/muka-iz-myagkikh-sortov-pshenitsy-tipa-00-biga-madre-ricca-optom-packshot.webp",
+     "image_width": 1122
     },
     {
      "slug": "muka-iz-myagkikh-sortov-pshenitsy-tipa-00-sacco-viola-optom",
@@ -1104,8 +1146,8 @@
      "format": "25 кг",
      "spec": "W 280/300 · P/L 0,55 · FN 280/300",
      "page": 34,
-     "image_lighting": [53, 87.5, 46, -16],
-     "image": "images/catalog/muka/muka-iz-myagkikh-sortov-pshenitsy-tipa-00-sacco-viola-optom.jpg"
+     "image": "images/catalog/muka/muka-iz-myagkikh-sortov-pshenitsy-tipa-00-sacco-viola-optom-packshot.webp",
+     "image_width": 1122
     },
     {
      "slug": "muchnaya-smes-dlya-rimskoy-pinsy-farina-per-pizza-romana-optom",
@@ -1115,8 +1157,8 @@
      "format": "25 кг",
      "spec": "W 490/520 · P/L 0,6 · FN 280/300",
      "page": 34,
-     "image_lighting": [51, 88, 46, -14],
-     "image": "images/catalog/muka/muchnaya-smes-dlya-rimskoy-pinsy-farina-per-pizza-romana-optom.jpg"
+     "image": "images/catalog/muka/muchnaya-smes-dlya-rimskoy-pinsy-farina-per-pizza-romana-optom-packshot.webp",
+     "image_width": 1122
     }
    ],
    "cover_pos": "left center"

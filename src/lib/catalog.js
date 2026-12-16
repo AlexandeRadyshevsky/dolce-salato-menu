@@ -22,25 +22,59 @@ export const catPath = (cat) => '/catalog/' + cat.slug;
 export const productPath = (cat, p) => '/catalog/' + cat.slug + '/' + p.slug;
 export const hasPackageShadow = (p) => ['spagetti-amadio-optom', 'linguine-amadio-optom'].includes(p.slug);
 
+// Target bottle height, as a percentage of the square image frame.
+const bottleHeights = {
+  250: 67,
+  500: 76,
+  750: 83,
+  1000: 88,
+  5000: 89,
+};
+
+// Retail jar photos share the same crop, even when the jars have different weights.
+const retailJarBounds = [8.4, 91];
+const retailJarHeights = new Map([
+  ['210 г', 49],
+  ['225 г', 54],
+  ['280 г', 67],
+  ['295 г', 73],
+  ['320 г', 79],
+  ['340 г', 85],
+]);
+
 export function productImageFrame(product, className) {
   if (hasPackageShadow(product)) return { className: `${className} package-shadow` };
-  if (!product.image_lighting) return { className };
+
+  const classes = [className];
+  const style = {};
+  const isRetailJar = product.image?.includes('/catalog/liniya-riteyl/');
+  const jarHeight = isRetailJar ? retailJarHeights.get(product.format) : undefined;
+  const bounds = jarHeight ? retailJarBounds : product.image_bottle_bounds;
+  if (bounds) {
+    const [top, base] = bounds;
+    const height = jarHeight ?? bottleHeights[product.image_bottle_volume] ?? 81.5;
+    const scale = height / (base - top);
+    classes.push('scaled-packshot');
+    style['--packshot-scale'] = scale;
+    style['--packshot-offset'] = `${90.5 - base * scale}%`;
+  }
+  if (!product.image_lighting) return { className: classes.join(' '), style };
 
   const [center, base, width, angle] = product.image_lighting;
-  const isPackagedVegetable = /\/catalog\/(ovoshchi|liniya-riteyl)\//.test(product.image);
+  const isPackagedVegetable = isRetailJar || product.image.includes('/catalog/ovoshchi/');
   const isVinegar = product.image.includes('/catalog/uksus/');
   const isDressing = isVinegar || product.image.includes('/catalog/olivkovoe-maslo/');
   const isRice = product.image.includes('/catalog/ris/');
   const isDessert = product.image.includes('/catalog/deserty/');
   const isHolidayProduct = product.image.includes('/catalog/prazdnichnaya-produktsiya/');
   const contactOnly = /\/catalog\/(ris|muka|deserty|prazdnichnaya-produktsiya|kremy-i-sousy)\//.test(product.image);
-  const classes = [className, 'oil-studio'];
-  const style = {
+  classes.push('oil-studio');
+  Object.assign(style, {
     '--oil-center': `${center}%`,
     '--oil-base': `${base}%`,
     '--oil-shadow-width': `${width}%`,
     '--contact-angle': angle === undefined ? undefined : `${angle}deg`,
-  };
+  });
 
   if (isPackagedVegetable || isVinegar) classes.push('studio-softbox');
   if (isPackagedVegetable) classes.push('studio-container');
